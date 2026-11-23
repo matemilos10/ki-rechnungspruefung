@@ -1,0 +1,76 @@
+{
+  "fall_id": "S16",
+  "testsatz": "B",
+  "titel": "Fehlerhafte E-Rechnung",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "e_rechnung_validierung"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Gesamtbetrag falsch (BR-CO-15)"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0601",
+    "lieferanten_nr": "K-90006",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "HO-77120",
+    "rechnungsdatum": "2026-10-26",
+    "leistungsdatum": "2026-10-21",
+    "bestell_nr": "B-SZ-0601",
+    "lieferant": {
+      "name": "Elektro Hoffmann GmbH & Co. KG",
+      "strasse": "Industriestraße 17",
+      "plz": "90411",
+      "ort": "Nürnberg",
+      "land": "DE",
+      "ust_idnr": "DE402718368",
+      "iban": "DE72760260000889012733",
+      "bic": "GENODEF1N02"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "E-200",
+        "bezeichnung": "LED-Panel 60x60",
+        "menge": 20,
+        "einheit": "Stück",
+        "einzelpreis": "34.50",
+        "steuersatz": 19,
+        "netto": "690.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-25",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "690.00",
+        "steuer": "131.10"
+      }
+    ],
+    "netto": "690.00",
+    "steuer": "131.10",
+    "brutto": "812.10"
+  }
+}

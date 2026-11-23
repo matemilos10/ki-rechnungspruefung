@@ -1,0 +1,82 @@
+{
+  "fall_id": "T019",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "preisabweichung",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Position 1: Einzelpreis 378.32 statt 305.10 EUR"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0144",
+    "lieferanten_nr": "K-10030",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2461",
+    "rechnungsdatum": "2026-08-26",
+    "leistungsdatum": "2026-08-23",
+    "bestell_nr": "B-2026-0144",
+    "lieferant": {
+      "name": "Patberg",
+      "strasse": "Gerlind-Nerger-Platz 95",
+      "plz": "14936",
+      "ort": "Schmölln",
+      "land": "DE",
+      "ust_idnr": "DE305137395",
+      "iban": "DE24402445502296120183",
+      "bic": "MNOKDEKXTUF"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 11,
+        "einheit": "Stück",
+        "einzelpreis": "378.32",
+        "steuersatz": 19,
+        "netto": "4161.52"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 8,
+        "einheit": "Pack",
+        "einzelpreis": "6.78",
+        "steuersatz": 19,
+        "netto": "54.24"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-10-25",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "4215.76",
+        "steuer": "800.99"
+      }
+    ],
+    "netto": "4215.76",
+    "steuer": "800.99",
+    "brutto": "5016.75"
+  }
+}

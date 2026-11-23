@@ -1,0 +1,85 @@
+{
+  "fall_id": "D15",
+  "testsatz": "D",
+  "titel": "Foto, fehlerfrei",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnung",
+    "beschreibung": "schräg fotografiert",
+    "verfremdung": "foto"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1215",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-1205",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1215",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "219.00",
+        "steuersatz": 19,
+        "netto": "438.00"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "69.90",
+        "steuersatz": 19,
+        "netto": "279.60"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "717.60",
+        "steuer": "136.34"
+      }
+    ],
+    "netto": "717.60",
+    "steuer": "136.34",
+    "brutto": "853.94"
+  }
+}

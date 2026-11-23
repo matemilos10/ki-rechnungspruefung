@@ -1,0 +1,85 @@
+{
+  "fall_id": "D21",
+  "testsatz": "D",
+  "titel": "Harter Scan, fehlerfrei",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnung",
+    "beschreibung": "100 dpi, 4° gedreht, blass, verrauscht",
+    "verfremdung": "scan_hart"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1221",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-1207",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1221",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 50,
+        "einheit": "Pack",
+        "einzelpreis": "4.80",
+        "steuersatz": 19,
+        "netto": "240.00"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1004",
+        "bezeichnung": "Ordner breit, blau",
+        "menge": 40,
+        "einheit": "Stück",
+        "einzelpreis": "2.90",
+        "steuersatz": 19,
+        "netto": "116.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "356.00",
+        "steuer": "67.64"
+      }
+    ],
+    "netto": "356.00",
+    "steuer": "67.64",
+    "brutto": "423.64"
+  }
+}

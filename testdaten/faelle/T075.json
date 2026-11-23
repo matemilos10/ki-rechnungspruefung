@@ -1,0 +1,87 @@
+{
+  "fall_id": "T075",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "dublette",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "gesperrt",
+    "verletzte_pruefungen": [
+      "dublette"
+    ],
+    "beschreibung": "Bereits gebuchte Rechnung mit leicht veränderter Rechnungsnummer"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0013",
+    "lieferanten_nr": "K-10003",
+    "gebuchte_rechnung": "ER-2026-00016"
+  },
+  "rechnung": {
+    "rechnungsnummer": "338",
+    "rechnungsdatum": "2026-08-03",
+    "leistungsdatum": "2026-08-03",
+    "bestell_nr": "B-2026-0013",
+    "lieferant": {
+      "name": "Gumprich",
+      "strasse": "Wiekplatz 9",
+      "plz": "70154",
+      "ort": "Bayreuth",
+      "land": "DE",
+      "ust_idnr": "DE225755622",
+      "iban": "DE46391171822782489638",
+      "bic": "YXWGDETZX27"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 31,
+        "einheit": "Pack",
+        "einzelpreis": "4.12",
+        "steuersatz": 19,
+        "netto": "127.72"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "232.31",
+        "steuersatz": 7,
+        "netto": "464.62"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-17",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "464.62",
+        "steuer": "32.52"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "127.72",
+        "steuer": "24.27"
+      }
+    ],
+    "netto": "592.34",
+    "steuer": "56.79",
+    "brutto": "649.13"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "fall_id": "T073",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0158",
+    "lieferanten_nr": "K-10033",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2711",
+    "rechnungsdatum": "2026-08-31",
+    "leistungsdatum": "2026-08-26",
+    "bestell_nr": "B-2026-0158",
+    "lieferant": {
+      "name": "Pergande",
+      "strasse": "Killerweg 331",
+      "plz": "32921",
+      "ort": "Sebnitz",
+      "land": "DE",
+      "ust_idnr": "DE205705929",
+      "iban": "DE11779979955271774490",
+      "bic": "LQCJDE32CDX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "405.69",
+        "steuersatz": 19,
+        "netto": "2839.83"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "805.70",
+        "steuersatz": 19,
+        "netto": "5639.90"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "182.70",
+        "steuersatz": 19,
+        "netto": "730.80"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "755.84",
+        "steuersatz": 19,
+        "netto": "3023.36"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-14",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "12233.89",
+        "steuer": "2324.44"
+      }
+    ],
+    "netto": "12233.89",
+    "steuer": "2324.44",
+    "brutto": "14558.33"
+  }
+}

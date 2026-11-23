@@ -1,0 +1,72 @@
+{
+  "fall_id": "T044",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "rechenfehler",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "rechnerisch"
+    ],
+    "beschreibung": "Bruttobetrag um 10.88 EUR zu hoch"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0118",
+    "lieferanten_nr": "K-10025",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02886",
+    "rechnungsdatum": "2026-08-21",
+    "leistungsdatum": "2026-08-17",
+    "bestell_nr": "B-2026-0118",
+    "lieferant": {
+      "name": "Eigenwillig",
+      "strasse": "Junkenweg 3-4",
+      "plz": "85884",
+      "ort": "Grevenbroich",
+      "land": "DE",
+      "ust_idnr": "DE842527221",
+      "iban": "DE49745171236851604817",
+      "bic": "LVXVDEQYXGO"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 18,
+        "einheit": "Stück",
+        "einzelpreis": "55.27",
+        "steuersatz": 19,
+        "netto": "994.86"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-10-20",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "994.86",
+        "steuer": "189.02"
+      }
+    ],
+    "netto": "994.86",
+    "steuer": "189.02",
+    "brutto": "1194.76"
+  }
+}

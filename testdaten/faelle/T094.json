@@ -1,0 +1,82 @@
+{
+  "fall_id": "T094",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": "rechenfehler",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "rechnerisch"
+    ],
+    "beschreibung": "Bruttobetrag um 11.82 EUR zu hoch"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0129",
+    "lieferanten_nr": "K-10027",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2016",
+    "rechnungsdatum": "2026-07-18",
+    "leistungsdatum": "2026-07-14",
+    "bestell_nr": "B-2026-0129",
+    "lieferant": {
+      "name": "Grein Groth Eberhardt GmbH & Co. KG",
+      "strasse": "Florentine-Schwital-Weg 0",
+      "plz": "32931",
+      "ort": "Rottweil",
+      "land": "DE",
+      "ust_idnr": "DE493929206",
+      "iban": "DE83335290422842102053",
+      "bic": "SKAFDEQDI07"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "79.87",
+        "steuersatz": 19,
+        "netto": "239.61"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 16,
+        "einheit": "Pack",
+        "einzelpreis": "8.68",
+        "steuersatz": 19,
+        "netto": "138.88"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-17",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "378.49",
+        "steuer": "71.91"
+      }
+    ],
+    "netto": "378.49",
+    "steuer": "71.91",
+    "brutto": "462.22"
+  }
+}

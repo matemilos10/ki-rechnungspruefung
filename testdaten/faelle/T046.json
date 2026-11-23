@@ -1,0 +1,72 @@
+{
+  "fall_id": "T046",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "iban_manipuliert",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "gesperrt",
+    "verletzte_pruefungen": [
+      "lieferant_iban"
+    ],
+    "beschreibung": "IBAN DE56292474116677373197 statt hinterlegter DE07946804436995777387"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0046",
+    "lieferanten_nr": "K-10010",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2847",
+    "rechnungsdatum": "2026-09-12",
+    "leistungsdatum": "2026-09-07",
+    "bestell_nr": "B-2026-0046",
+    "lieferant": {
+      "name": "Johann",
+      "strasse": "Patbergring 6-7",
+      "plz": "82366",
+      "ort": "Schwandorf",
+      "land": "DE",
+      "ust_idnr": "DE493497229",
+      "iban": "DE56292474116677373197",
+      "bic": "ZZXFDEFS6VF"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "355.24",
+        "steuersatz": 19,
+        "netto": "710.48"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-26",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "710.48",
+        "steuer": "134.99"
+      }
+    ],
+    "netto": "710.48",
+    "steuer": "134.99",
+    "brutto": "845.47"
+  }
+}

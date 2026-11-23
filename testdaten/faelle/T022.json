@@ -1,0 +1,97 @@
+{
+  "fall_id": "T022",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "rechenfehler",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "rechnerisch"
+    ],
+    "beschreibung": "Bruttobetrag um 17.83 EUR zu hoch"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0126",
+    "lieferanten_nr": "K-10026",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02225",
+    "rechnungsdatum": "2026-09-08",
+    "leistungsdatum": "2026-09-08",
+    "bestell_nr": "B-2026-0126",
+    "lieferant": {
+      "name": "Barth Scholl KG",
+      "strasse": "Friedericke-Bolnbach-Allee 24-36",
+      "plz": "04711",
+      "ort": "Pirmasens",
+      "land": "DE",
+      "ust_idnr": "DE820709379",
+      "iban": "DE64267586926179640537",
+      "bic": "OHLDDEX8WDZ"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "235.91",
+        "steuersatz": 7,
+        "netto": "235.91"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "279.03",
+        "steuersatz": 19,
+        "netto": "1395.15"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "907.60",
+        "steuersatz": 19,
+        "netto": "3630.40"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-22",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "235.91",
+        "steuer": "16.51"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "5025.55",
+        "steuer": "954.85"
+      }
+    ],
+    "netto": "5261.46",
+    "steuer": "971.36",
+    "brutto": "6250.65"
+  }
+}

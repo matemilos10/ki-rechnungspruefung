@@ -1,0 +1,77 @@
+{
+  "fall_id": "D06",
+  "testsatz": "D",
+  "titel": "Handschriftlicher Vermerk mit Preisabweichung",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "abgleich_bestellung"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Preis 319,00 statt bestellter 289,00",
+    "verfremdung": "handschrift"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1206",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-1202",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1206",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "319.00",
+        "steuersatz": 19,
+        "netto": "638.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "638.00",
+        "steuer": "121.22"
+      }
+    ],
+    "netto": "638.00",
+    "steuer": "121.22",
+    "brutto": "759.22"
+  }
+}

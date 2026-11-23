@@ -1,0 +1,77 @@
+{
+  "fall_id": "D04",
+  "testsatz": "D",
+  "titel": "Stempel über der IBAN, fremde IBAN",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "iban"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "IBAN nicht hinterlegt, Stempel überdeckt sie teilweise",
+    "verfremdung": "stempel_iban"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1204",
+    "lieferanten_nr": "K-90004",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "WB-26-3501",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1204",
+    "lieferant": {
+      "name": "Technikhandel Weber GmbH",
+      "strasse": "Leopoldstraße 51",
+      "plz": "80802",
+      "ort": "München",
+      "land": "DE",
+      "ust_idnr": "DE273059180",
+      "iban": "DE11500105170648489811",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "149.00",
+        "steuersatz": 19,
+        "netto": "596.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "596.00",
+        "steuer": "113.24"
+      }
+    ],
+    "netto": "596.00",
+    "steuer": "113.24",
+    "brutto": "709.24"
+  }
+}

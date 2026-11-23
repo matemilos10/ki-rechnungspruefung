@@ -1,0 +1,100 @@
+{
+  "fall_id": "T025",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0145",
+    "lieferanten_nr": "K-10030",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2462",
+    "rechnungsdatum": "2026-08-11",
+    "leistungsdatum": "2026-08-11",
+    "bestell_nr": "B-2026-0145",
+    "lieferant": {
+      "name": "Patberg",
+      "strasse": "Gerlind-Nerger-Platz 95",
+      "plz": "14936",
+      "ort": "Schmölln",
+      "land": "DE",
+      "ust_idnr": "DE305137395",
+      "iban": "DE24402445502296120183",
+      "bic": "MNOKDEKXTUF"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "792.90",
+        "steuersatz": 19,
+        "netto": "3171.60"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "284.16",
+        "steuersatz": 19,
+        "netto": "1989.12"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 40,
+        "einheit": "Pack",
+        "einzelpreis": "5.62",
+        "steuersatz": 19,
+        "netto": "224.80"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "194.75",
+        "steuersatz": 19,
+        "netto": "584.25"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-10-10",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "5969.77",
+        "steuer": "1134.26"
+      }
+    ],
+    "netto": "5969.77",
+    "steuer": "1134.26",
+    "brutto": "7104.03"
+  }
+}

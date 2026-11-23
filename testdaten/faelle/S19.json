@@ -1,0 +1,76 @@
+{
+  "fall_id": "S19",
+  "testsatz": "B",
+  "titel": "Gesperrter Lieferant",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "lieferant"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Gesperrter Lieferant"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0801",
+    "lieferanten_nr": "K-90008",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "BA-2026-233",
+    "rechnungsdatum": "2026-10-30",
+    "leistungsdatum": "2026-10-22",
+    "bestell_nr": "B-SZ-0801",
+    "lieferant": {
+      "name": "Bürodienst Albrecht GmbH",
+      "strasse": "Ostwall 23",
+      "plz": "47798",
+      "ort": "Krefeld",
+      "land": "DE",
+      "ust_idnr": "DE266183047",
+      "iban": "DE52250501800910044532",
+      "bic": "SPKHDE2HXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "B-10",
+        "bezeichnung": "Aktenvernichter Sicherheitsstufe P-4",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "145.00",
+        "steuersatz": 19,
+        "netto": "435.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-29",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "435.00",
+        "steuer": "82.65"
+      }
+    ],
+    "netto": "435.00",
+    "steuer": "82.65",
+    "brutto": "517.65"
+  }
+}

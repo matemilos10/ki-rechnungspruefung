@@ -1,0 +1,77 @@
+{
+  "fall_id": "D26",
+  "testsatz": "D",
+  "titel": "Harter Scan mit Preisabweichung",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "abgleich_bestellung"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Preis 79,90 statt bestellter 69,90",
+    "verfremdung": "scan_hart"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1226",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-1208",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1226",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "79.90",
+        "steuersatz": 19,
+        "netto": "479.40"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "479.40",
+        "steuer": "91.09"
+      }
+    ],
+    "netto": "479.40",
+    "steuer": "91.09",
+    "brutto": "570.49"
+  }
+}

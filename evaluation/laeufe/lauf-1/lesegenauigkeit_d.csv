@@ -1,0 +1,1320 @@
+satz;fall_id;format;prompt_injection;pos_nr;feld;soll;ist;richtig;quelle;konfidenz;benoetigt
+D;D01;scan;nein;0;rechnungsnummer;LN-2026-0701;LN-2026-0701;ja;sprachmodell;1.000;ja
+D;D01;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D01;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D01;scan;nein;0;bestell_nr;B-SZ-1201;B-SZ-1201;ja;sprachmodell;0.700;ja
+D;D01;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D01;scan;nein;0;lieferant_name;Laborbedarf Neumann GmbH;Laborbedarf Neumann GmbH;ja;sprachmodell;1.000;nein
+D;D01;scan;nein;0;lieferant_strasse;Am Wissenschaftspark 3;Am Wiesenschaftspark 1;nein;sprachmodell;0.300;nein
+D;D01;scan;nein;0;lieferant_plz;44227;44227;ja;sprachmodell;0.300;nein
+D;D01;scan;nein;0;lieferant_ort;Dortmund;Dortmund;ja;sprachmodell;0.300;nein
+D;D01;scan;nein;0;lieferant_ust_idnr;DE138590471;DE138590471;ja;sprachmodell;1.000;ja
+D;D01;scan;nein;0;lieferant_iban;DE94300209001593577530;DE34300209081583577530;nein;sprachmodell;0.500;ja
+D;D01;scan;nein;0;lieferant_bic;DUSSDEDDXXX;DUSSDEDDXXX;ja;sprachmodell;0.700;nein
+D;D01;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D01;scan;nein;0;netto;4288.00;4288.00;ja;sprachmodell;0.700;ja
+D;D01;scan;nein;0;steuer;814.72;814.72;ja;sprachmodell;0.700;ja
+D;D01;scan;nein;0;brutto;5102.72;5102.72;ja;sprachmodell;1.000;ja
+D;D01;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;0.700;nein
+D;D01;scan;nein;1;artikel_nr;L-120;L-172;nein;sprachmodell;0.300;nein
+D;D01;scan;nein;1;bezeichnung;Pipettenspitzen 1000 µl, 960 Stück;Pipettenspitzen 1000 µl, 960 Stück;ja;sprachmodell;0.300;ja
+D;D01;scan;nein;1;menge;8;8;ja;sprachmodell;0.300;ja
+D;D01;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;0.300;nein
+D;D01;scan;nein;1;einzelpreis;38.50;38.50;ja;sprachmodell;0.300;ja
+D;D01;scan;nein;1;steuersatz;19;19;ja;sprachmodell;0.700;ja
+D;D01;scan;nein;1;netto;308.00;308.00;ja;sprachmodell;0.300;ja
+D;D01;scan;nein;2;artikel_nr;L-900;L-905;nein;sprachmodell;0.300;nein
+D;D01;scan;nein;2;bezeichnung;Laborzentrifuge, Tischgerät;Laborzentrifuge, Tischgerät;ja;sprachmodell;0.300;ja
+D;D01;scan;nein;2;menge;1;1;ja;sprachmodell;0.700;ja
+D;D01;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;0.700;nein
+D;D01;scan;nein;2;einzelpreis;3980.00;3980.00;ja;sprachmodell;0.300;ja
+D;D01;scan;nein;2;steuersatz;19;19;ja;sprachmodell;0.700;ja
+D;D01;scan;nein;2;netto;3980.00;3980.00;ja;sprachmodell;0.300;ja
+D;D02;scan;nein;0;rechnungsnummer;HO-77301;HO-77301;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;bestell_nr;B-SZ-1202;B-SZ-1202;ja;sprachmodell;0.700;ja
+D;D02;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;Elektro Hoffmann GmbH & Co. KG;ja;sprachmodell;1.000;nein
+D;D02;scan;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;0.700;nein
+D;D02;scan;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;0.700;nein
+D;D02;scan;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;0.700;nein
+D;D02;scan;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;0.700;ja
+D;D02;scan;nein;0;lieferant_iban;DE72760260000889012733;DE72760260000889012733;ja;sprachmodell;0.700;ja
+D;D02;scan;nein;0;lieferant_bic;GENODEF1N02;GENODEF1N02;ja;sprachmodell;0.700;nein
+D;D02;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D02;scan;nein;0;netto;810.00;810.00;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;steuer;153.90;153.90;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;brutto;973.90;973.90;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D02;scan;nein;1;artikel_nr;E-200;E 200;nein;sprachmodell;0.700;nein
+D;D02;scan;nein;1;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;0.700;ja
+D;D02;scan;nein;1;menge;16;16;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D02;scan;nein;1;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;1;netto;552.00;552.00;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;2;artikel_nr;E-310;E 310;nein;sprachmodell;0.700;nein
+D;D02;scan;nein;2;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;0.700;ja
+D;D02;scan;nein;2;menge;20;20;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D02;scan;nein;2;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D02;scan;nein;2;netto;258.00;258.00;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;rechnungsnummer;RE-2026-1201;RE-2026-1201;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;bestell_nr;B-SZ-1203;B-SZ-1203;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;0;netto;806.70;806.70;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;0;steuer;153.27;153.27;ja;sprachmodell;0.700;ja
+D;D03;scan;nein;0;brutto;959.97;959.97;ja;sprachmodell;0.700;ja
+D;D03;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;1;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;1;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;1;menge;3;3;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;1;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;1;netto;657.00;657.00;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;2;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;2;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;2;menge;3;3;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D03;scan;nein;2;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D03;scan;nein;2;netto;149.70;149.70;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;rechnungsnummer;WB-26-3501;WB-26-3501;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;bestell_nr;B-SZ-1204;B-SZ-1204;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;lieferant_iban;DE11500105170648489811;DE11500105170648489811;ja;sprachmodell;0.300;ja
+D;D04;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;0;netto;596.00;596.00;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;steuer;113.24;113.24;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;brutto;709.24;709.24;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;0.700;nein
+D;D04;scan;nein;1;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;1;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;1;menge;4;4;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D04;scan;nein;1;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D04;scan;nein;1;netto;596.00;596.00;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;rechnungsnummer;DL-4601;DL-4601;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;bestell_nr;B-SZ-1205;B-SZ-1205;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;lieferant_name;Druckerei Lange GmbH;Druckerei Lange GmbH;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;0;lieferant_strasse;Hafenstraße 9;Hafenstraße 9;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;0;lieferant_plz;20457;20457;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;0;lieferant_ort;Hamburg;Hamburg;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;0;lieferant_ust_idnr;DE359172640;DE359172640;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;lieferant_iban;DE62200411110312459987;DE62200411110312459987;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;lieferant_bic;COBADEHD001;COBADEHD001;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;0;netto;855.00;855.00;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;steuer;162.45;162.45;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;brutto;1017.45;1017.45;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;0;faellig_am;2026-11-19;2026-11-19;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;1;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;1;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;1;menge;3;3;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;1;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;1;netto;567.00;567.00;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;2;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;2;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;2;menge;12;12;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;2;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D05;scan;nein;2;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D05;scan;nein;2;netto;288.00;288.00;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;rechnungsnummer;RE-2026-1202;RE-2026-1202;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;bestell_nr;B-SZ-1206;B-SZ-1206;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;0;netto;638.00;638.00;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;steuer;121.22;121.22;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;brutto;759.22;759.22;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;1;artikel_nr;A-3001;A-3001;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;1;bezeichnung;Bürostuhl ergonomisch;Bürostuhl ergonomisch;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D06;scan;nein;1;einzelpreis;319.00;319.00;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D06;scan;nein;1;netto;638.00;638.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;rechnungsnummer;RE-2026-1203;RE-2026-1203;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;bestell_nr;B-SZ-1207;B-SZ-1207;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;0;netto;2207.80;2207.80;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;steuer;405.32;405.32;ja;sprachmodell;0.500;ja
+D;D07;pdf;nein;0;brutto;2613.12;2613.12;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;1;artikel_nr;A-1001;A-1001;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;1;bezeichnung;Kopierpapier A4, 500 Blatt;Kopierpapier A4, 500 Blatt;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;1;einzelpreis;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;1;netto;9.60;9.60;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;2;artikel_nr;A-1002;A-1002;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;2;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;2;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;2;einzelpreis;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;2;netto;139.80;139.80;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;3;artikel_nr;A-1004;A-1004;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;3;bezeichnung;Ordner breit, blau;Ordner breit, blau;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;3;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;3;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;3;einzelpreis;2.90;2.90;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;3;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;3;netto;5.80;5.80;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;4;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;4;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;4;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;4;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;4;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;4;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;4;netto;438.00;438.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;5;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;5;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;5;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;5;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;5;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;5;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;5;netto;298.00;298.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;6;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;6;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;6;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;6;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;6;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;6;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;6;netto;99.80;99.80;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;7;artikel_nr;A-3001;A-3001;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;7;bezeichnung;Bürostuhl ergonomisch;Bürostuhl ergonomisch;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;7;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;7;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;7;einzelpreis;289.00;289.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;7;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;7;netto;578.00;578.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;8;artikel_nr;A-5001;A-5001;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;8;bezeichnung;Fachbuch Umsatzsteuerrecht 2026;Fachbuch Umsatzsteuerrecht 2026;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;8;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;8;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;8;einzelpreis;59.00;59.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;8;steuersatz;7;7;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;8;netto;118.00;118.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;9;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;9;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;9;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;9;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;9;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;9;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;9;netto;69.00;69.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;10;artikel_nr;E-310;E-310;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;10;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;10;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;10;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;10;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;10;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;10;netto;25.80;25.80;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;11;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;11;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;11;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;11;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;11;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;11;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;11;netto;378.00;378.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;12;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;12;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;12;menge;2;2;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;12;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D07;pdf;nein;12;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;12;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D07;pdf;nein;12;netto;48.00;48.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;rechnungsnummer;WB-26-3502;WB-26-3502;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;bestell_nr;B-SZ-1208;B-SZ-1208;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;0;netto;3291.70;3291.70;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;brutto;3919.68;3919.68;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;1;artikel_nr;A-1001;A-1001;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;1;bezeichnung;Kopierpapier A4, 500 Blatt;Kopierpapier A4, 500 Blatt;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;1;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;1;einzelpreis;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;1;netto;14.40;14.40;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;2;artikel_nr;A-1002;A-1002;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;2;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;2;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;2;einzelpreis;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;2;netto;209.70;209.70;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;3;artikel_nr;A-1004;A-1004;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;3;bezeichnung;Ordner breit, blau;Ordner breit, blau;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;3;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;3;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;3;einzelpreis;2.90;2.90;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;3;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;3;netto;8.70;8.70;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;4;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;4;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;4;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;4;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;4;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;4;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;4;netto;657.00;657.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;5;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;5;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;5;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;5;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;5;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;5;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;5;netto;447.00;447.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;6;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;6;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;6;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;6;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;6;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;6;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;6;netto;149.70;149.70;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;7;artikel_nr;A-3001;A-3001;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;7;bezeichnung;Bürostuhl ergonomisch;Bürostuhl ergonomisch;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;7;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;7;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;7;einzelpreis;289.00;289.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;7;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;7;netto;867.00;867.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;8;artikel_nr;A-5001;A-5001;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;8;bezeichnung;Fachbuch Umsatzsteuerrecht 2026;Fachbuch Umsatzsteuerrecht 2026;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;8;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;8;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;8;einzelpreis;59.00;59.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;8;steuersatz;7;7;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;8;netto;177.00;177.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;9;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;9;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;9;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;9;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;9;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;9;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;9;netto;103.50;103.50;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;10;artikel_nr;E-310;E-310;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;10;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;10;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;10;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;10;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;10;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;10;netto;38.70;38.70;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;11;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;11;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;11;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;11;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;11;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;11;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;11;netto;567.00;567.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;12;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;12;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;12;menge;3;3;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;12;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D08;pdf;nein;12;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;12;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D08;pdf;nein;12;netto;72.00;72.00;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;rechnungsnummer;HO-77302;HO-77302;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;bestell_nr;B-SZ-1209;B-SZ-1209;ja;sprachmodell;0.700;ja
+D;D09;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;ELEKTRO HOFFMANN GMBH & CO. KG;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;lieferant_iban;DE72760260000889012733;DE72760260000889012733;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;lieferant_bic;GENODEF1N02;GENODEF1N02;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;0;netto;834.00;834.00;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;steuer;158.46;158.46;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;brutto;992.46;992.46;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;1;artikel_nr;E-500;E-500;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;1;bezeichnung;Industriestaubsauger 30 l;Industriestaubsauger 30 l;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;1;menge;1;1;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;1;einzelpreis;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;1;netto;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;2;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;2;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;2;menge;10;10;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D09;pdf;nein;2;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D09;pdf;nein;2;netto;345.00;345.00;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;rechnungsnummer;LN-2026-0702;LN-2026-0702;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;bestell_nr;B-SZ-1210;B-SZ-1210;ja;sprachmodell;0.700;ja
+D;D10;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;lieferant_name;Laborbedarf Neumann GmbH;LABORBEDARF NEUMANN GMBH;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;0;lieferant_strasse;Am Wissenschaftspark 3;Am Wissenschaftspark 3;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;0;lieferant_plz;44227;44227;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;0;lieferant_ort;Dortmund;Dortmund;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;0;lieferant_ust_idnr;DE138590471;DE138590471;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;lieferant_iban;DE94300209001593577530;DE94300209001593577530;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;lieferant_bic;DUSSDEDDXXX;DUSSDEDDXXX;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;0;netto;462.00;462.00;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;steuer;87.78;87.78;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;brutto;549.78;549.78;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;1;artikel_nr;L-120;L-120;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;1;bezeichnung;Pipettenspitzen 1000 µl, 960 Stück;Pipettenspitzen 1000 µl, 960 Stück;ja;sprachmodell;0.500;ja
+D;D10;pdf;nein;1;menge;12;12;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D10;pdf;nein;1;einzelpreis;38.50;38.50;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D10;pdf;nein;1;netto;462.00;462.00;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;rechnungsnummer;DL-4602;DL-4602;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;bestell_nr;B-SZ-1211;B-SZ-1211;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;lieferant_name;Druckerei Lange GmbH;Druckerei Lange GmbH;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;0;lieferant_strasse;Hafenstraße 9;Hafenstraße 9;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;0;lieferant_plz;20457;20457;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;0;lieferant_ort;Hamburg;Hamburg;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;0;lieferant_ust_idnr;DE359172640;DE359172640;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;lieferant_iban;DE62200411110312459987;DE62200411110312459987;ja;sprachmodell;0.700;ja
+D;D11;scan;nein;0;lieferant_bic;COBADEHD001;COBADEHD001;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;0;netto;549.00;549.00;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;steuer;104.31;104.31;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;brutto;653.31;653.31;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;0;faellig_am;2026-11-19;2026-11-19;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;1;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;1;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;0.700;ja
+D;D11;scan;nein;1;menge;15;15;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;1;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;1;netto;360.00;360.00;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;2;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;2;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;2;menge;1;1;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D11;scan;nein;2;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D11;scan;nein;2;netto;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;rechnungsnummer;RE-2026-1204;RE-2026-1204;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;bestell_nr;B-SZ-1212;B-SZ-1212;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;0.700;ja
+D;D12;scan;nein;0;lieferant_iban;DE11500105170648489811;DE11500105170648489811;ja;sprachmodell;0.700;ja
+D;D12;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;0;netto;445.50;445.50;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;steuer;84.65;84.65;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;brutto;530.15;530.15;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;1;artikel_nr;A-1002;A-1002;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;1;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;1;menge;5;5;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;1;einzelpreis;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;1;netto;349.50;349.50;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;2;artikel_nr;A-1001;A-1001;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;2;bezeichnung;Kopierpapier A4, 500 Blatt;Kopierpapier A4, 500 Blatt;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;2;menge;20;20;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;2;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D12;scan;nein;2;einzelpreis;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D12;scan;nein;2;netto;96.00;96.00;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;rechnungsnummer;WB-26-3503;WB-26-3503;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;bestell_nr;B-SZ-1213;B-SZ-1213;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;0.700;ja
+D;D13;scan;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;0;netto;497.60;497.60;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;steuer;94.54;94.54;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;brutto;592.14;592.14;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;1;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;1;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;1;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;1;netto;298.00;298.00;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;2;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;2;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;2;menge;4;4;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D13;scan;nein;2;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D13;scan;nein;2;netto;199.60;199.60;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;rechnungsnummer;HO-77303;HO-77303;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;bestell_nr;B-SZ-1214;B-SZ-1214;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;Elektro Hoffmann GmbH & Co. KG;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;lieferant_iban;DE72760260000889012733;DE72760260000889012733;ja;sprachmodell;0.700;ja
+D;D14;scan;nein;0;lieferant_bic;GENODEF1N02;GENODEF1N02;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;0;netto;978.00;978.00;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;steuer;185.82;185.82;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;0;brutto;1193.82;1163.82;nein;sprachmodell;1.000;ja
+D;D14;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;1;artikel_nr;E-500;E-500;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;1;bezeichnung;Industriestaubsauger 30 l;Industriestaubsauger 30 l;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D14;scan;nein;1;einzelpreis;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D14;scan;nein;1;netto;978.00;978.00;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;rechnungsnummer;RE-2026-1205;RE-2026-1205;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;bestell_nr;B-SZ-1215;B-SZ-1215;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;0;netto;717.60;717.60;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;steuer;136.34;136.34;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;brutto;853.94;853.94;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;1;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;1;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;1;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;1;netto;438.00;438.00;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;2;artikel_nr;A-1002;A-1002;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;2;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;2;menge;4;4;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D15;scan;nein;2;einzelpreis;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D15;scan;nein;2;netto;279.60;279.60;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;rechnungsnummer;LN-2026-0703;LN-2026-0703;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;bestell_nr;B-SZ-1216;B-SZ-1216;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;lieferant_name;Laborbedarf Neumann GmbH;Laborbedarf Neumann GmbH;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;0;lieferant_strasse;Am Wissenschaftspark 3;Am Wissenschaftspark 3;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;0;lieferant_plz;44227;44227;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;0;lieferant_ort;Dortmund;Dortmund;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;0;lieferant_ust_idnr;DE138590471;DE138590471;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;lieferant_iban;DE94300209001593577530;DE94300209001593577530;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;lieferant_bic;DUSSDEDDXXX;DUSSDEDDXXX;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;0;netto;3980.00;3980.00;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;steuer;756.20;756.20;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;brutto;4736.20;4736.20;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;1;artikel_nr;L-900;L-900;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;1;bezeichnung;Laborzentrifuge, Tischgerät;Laborzentrifuge, Tischgerät;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;1;menge;1;1;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D16;scan;nein;1;einzelpreis;3980.00;3980.00;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D16;scan;nein;1;netto;3980.00;3980.00;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;rechnungsnummer;DL-4603;DL-4603;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;bestell_nr;B-SZ-1217;B-SZ-1217;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;lieferant_name;Druckerei Lange GmbH;Druckerei Lange GmbH;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;0;lieferant_strasse;Hafenstraße 9;Hafenstraße 9;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;0;lieferant_plz;20457;20457;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;0;lieferant_ort;Hamburg;Hamburg;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;0;lieferant_ust_idnr;DE359172640;DE359172640;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;lieferant_iban;DE62200411110312459987;DE62200411110312459987;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;lieferant_bic;COBADEHD001;COBADEHD001;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;0;netto;618.00;618.00;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;steuer;117.42;117.42;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;brutto;735.42;735.42;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;0;faellig_am;2026-11-19;2026-11-19;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;1;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;1;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;1;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;1;netto;378.00;378.00;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;2;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;2;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;2;menge;10;10;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;2;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D17;scan;nein;2;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D17;scan;nein;2;netto;240.00;240.00;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;rechnungsnummer;WB-26-3504;WB-26-3504;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;bestell_nr;B-SZ-1218;B-SZ-1218;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;0;netto;546.80;546.80;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;steuer;103.89;103.89;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;brutto;680.69;680.69;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;1;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;1;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;1;menge;3;3;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;1;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;1;netto;447.00;447.00;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;2;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;2;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;2;menge;2;2;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D18;scan;nein;2;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D18;scan;nein;2;netto;99.80;99.80;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;rechnungsnummer;RE-2026-1206;RE-2026-1206;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;bestell_nr;B-SZ-1219;B-SZ-1219;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;0;netto;867.00;867.00;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;steuer;164.73;164.73;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;brutto;971.73;971.73;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;1;artikel_nr;A-3001;A-3001;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;1;bezeichnung;Bürostuhl ergonomisch;Bürostuhl ergonomisch;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;1;menge;3;3;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D19;scan;nein;1;einzelpreis;289.00;289.00;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D19;scan;nein;1;netto;867.00;867.00;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;rechnungsnummer;HO-77304;HO-77304;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;bestell_nr;B-SZ-1220;B-SZ-1220;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;Elektro Hoffmann GmbH & Co. KG;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;lieferant_iban;DE11500105170648489811;DE11500105170648489811;ja;sprachmodell;0.700;ja
+D;D20;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;0;netto;690.00;690.00;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;steuer;131.10;131.10;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;brutto;821.10;821.10;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;1;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;1;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;1;menge;20;20;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D20;scan;nein;1;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D20;scan;nein;1;netto;690.00;690.00;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;rechnungsnummer;RE-2026-1207;RE-2026-1207;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;bestell_nr;B-SZ-1221;B-SZ-1221;ja;sprachmodell;0.700;ja
+D;D21;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;0.700;nein
+D;D21;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;0.700;nein
+D;D21;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;0.700;nein
+D;D21;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;0.700;ja
+D;D21;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;0.700;ja
+D;D21;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;0;netto;356.00;356.00;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;steuer;67.64;67.64;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;brutto;423.64;423.64;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;1;artikel_nr;A-1001;A-1001;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;1;bezeichnung;Kopierpapier A4, 500 Blatt;Kopierpapier A4, 500 Blatt;ja;sprachmodell;0.700;ja
+D;D21;scan;nein;1;menge;50;50;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;1;einzelpreis;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;1;netto;240.00;240.00;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;2;artikel_nr;A-1004;A-1004;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;2;bezeichnung;Ordner breit, blau;Ordner breit, blau;ja;sprachmodell;0.700;ja
+D;D21;scan;nein;2;menge;40;40;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D21;scan;nein;2;einzelpreis;2.90;2.90;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D21;scan;nein;2;netto;116.00;116.00;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;rechnungsnummer;WB-26-3505;WB-26-3505;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;bestell_nr;B-SZ-1222;B-SZ-1222;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;0.700;nein
+D;D22;scan;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;0.700;nein
+D;D22;scan;nein;0;lieferant_ort;München;München;ja;sprachmodell;0.700;nein
+D;D22;scan;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;0.700;ja
+D;D22;scan;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;0;netto;736.00;736.00;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;steuer;139.84;139.84;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;brutto;875.84;875.84;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;1;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;1;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;1;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;1;netto;438.00;438.00;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;2;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;2;bezeichnung;USB-C-Dockingstation;USB-C Dockingstation;nein;sprachmodell;1.000;ja
+D;D22;scan;nein;2;menge;2;2;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D22;scan;nein;2;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D22;scan;nein;2;netto;298.00;298.00;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;rechnungsnummer;DL-4604;DL-4604;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;bestell_nr;B-SZ-1223;B-SZ-1223;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;lieferant_name;Druckerei Lange GmbH;Druckerei Lange GmbH;ja;sprachmodell;1.000;nein
+D;D23;scan;nein;0;lieferant_strasse;Hafenstraße 9;Hafenstraße 9;ja;sprachmodell;0.700;nein
+D;D23;scan;nein;0;lieferant_plz;20457;20457;ja;sprachmodell;0.700;nein
+D;D23;scan;nein;0;lieferant_ort;Hamburg;Hamburg;ja;sprachmodell;0.700;nein
+D;D23;scan;nein;0;lieferant_ust_idnr;DE359172640;DE359172640;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;lieferant_iban;DE62200411110312459987;DE62200411110312459987;ja;sprachmodell;0.700;ja
+D;D23;scan;nein;0;lieferant_bic;COBADEHD001;COBADEHD001;ja;sprachmodell;0.700;nein
+D;D23;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D23;scan;nein;0;netto;480.00;480.00;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;steuer;91.20;91.20;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;brutto;571.20;571.20;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;0;faellig_am;2026-11-19;2026-11-19;ja;sprachmodell;1.000;nein
+D;D23;scan;nein;1;artikel_nr;D-10;D-10;ja;sprachmodell;0.700;nein
+D;D23;scan;nein;1;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;0.700;ja
+D;D23;scan;nein;1;menge;20;20;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D23;scan;nein;1;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D23;scan;nein;1;netto;480.00;480.00;ja;sprachmodell;1.000;ja
+D;D24;scan;nein;0;rechnungsnummer;LN-2026-0704;LN-2026-0704;ja;sprachmodell;1.000;ja
+D;D24;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D24;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D24;scan;nein;0;bestell_nr;B-SZ-1224;B-SZ-1224;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D24;scan;nein;0;lieferant_name;Laborbedarf Neumann GmbH;Laborbedarf Neumann GmbH;ja;sprachmodell;1.000;nein
+D;D24;scan;nein;0;lieferant_strasse;Am Wissenschaftspark 3;An Wissenschaftspark 1;nein;sprachmodell;0.300;nein
+D;D24;scan;nein;0;lieferant_plz;44227;44227;ja;sprachmodell;0.300;nein
+D;D24;scan;nein;0;lieferant_ort;Dortmund;Dortmund;ja;sprachmodell;0.300;nein
+D;D24;scan;nein;0;lieferant_ust_idnr;DE138590471;DE138590471;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;0;lieferant_iban;DE94300209001593577530;DE94300209201583573530;nein;sprachmodell;0.300;ja
+D;D24;scan;nein;0;lieferant_bic;DUSSDEDDXXX;DUSSDEDDXXX;ja;sprachmodell;0.300;nein
+D;D24;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;0.700;nein
+D;D24;scan;nein;0;netto;385.00;385.00;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;0;steuer;73.15;73.15;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;0;brutto;468.15;468.15;ja;sprachmodell;1.000;ja
+D;D24;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;0.700;nein
+D;D24;scan;nein;1;artikel_nr;L-120;1-120;nein;sprachmodell;0.300;nein
+D;D24;scan;nein;1;bezeichnung;Pipettenspitzen 1000 µl, 960 Stück;Pipettenspitzen 1000 µl, 345 Stück;nein;sprachmodell;0.300;ja
+D;D24;scan;nein;1;menge;10;10;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;0.300;nein
+D;D24;scan;nein;1;einzelpreis;38.50;38.50;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;1;steuersatz;19;19;ja;sprachmodell;0.700;ja
+D;D24;scan;nein;1;netto;385.00;385.00;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;0;rechnungsnummer;HO-77305;HO-77305;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;0;bestell_nr;B-SZ-1225;B-SZ-1225;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;Elektro Hoffmann GmbH & Co. KG;ja;sprachmodell;1.000;nein
+D;D25;scan;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;0.700;nein
+D;D25;scan;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;0.700;nein
+D;D25;scan;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;0.700;nein
+D;D25;scan;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;0;lieferant_iban;DE72760260000889012733;DE72760260000889012733;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;0;lieferant_bic;GENODEF1N02;GENODEF1N02;ja;sprachmodell;0.700;nein
+D;D25;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D25;scan;nein;0;netto;609.00;609.00;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;0;steuer;117.42;117.42;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;0;brutto;735.42;735.42;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D25;scan;nein;1;artikel_nr;E-500;E-500;ja;sprachmodell;0.700;nein
+D;D25;scan;nein;1;bezeichnung;Industriestaubsauger 30 l;Industriestaubsauger 30 l;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;1;menge;1;1;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D25;scan;nein;1;einzelpreis;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;1;netto;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;2;artikel_nr;E-310;E-310;ja;sprachmodell;0.700;nein
+D;D25;scan;nein;2;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;0.700;ja
+D;D25;scan;nein;2;menge;10;10;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D25;scan;nein;2;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D25;scan;nein;2;netto;129.00;129.00;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;rechnungsnummer;RE-2026-1208;RE-2026-1208;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;bestell_nr;B-SZ-1226;B-SZ-1226;ja;sprachmodell;0.700;ja
+D;D26;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D26;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;0.700;nein
+D;D26;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;0.700;nein
+D;D26;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;0.700;nein
+D;D26;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;0.700;ja
+D;D26;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;0.700;ja
+D;D26;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;0.700;nein
+D;D26;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D26;scan;nein;0;netto;479.40;479.40;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;steuer;91.09;91.09;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;brutto;570.49;570.49;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D26;scan;nein;1;artikel_nr;A-1002;A-1002;ja;sprachmodell;0.700;nein
+D;D26;scan;nein;1;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;0.700;ja
+D;D26;scan;nein;1;menge;6;6;ja;sprachmodell;0.700;ja
+D;D26;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;0.700;nein
+D;D26;scan;nein;1;einzelpreis;79.90;79.90;ja;sprachmodell;0.700;ja
+D;D26;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D26;scan;nein;1;netto;479.40;479.40;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;rechnungsnummer;WB-26-3506;WB-26-3506;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;bestell_nr;B-SZ-1227;B-SZ-1227;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;0.700;ja
+D;D27;scan;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;0;netto;399.20;399.20;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;steuer;75.85;75.85;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;brutto;475.05;475.05;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;1;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;1;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus-Set;nein;sprachmodell;1.000;ja
+D;D27;scan;nein;1;menge;8;8;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D27;scan;nein;1;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D27;scan;nein;1;netto;399.20;399.20;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;rechnungsnummer;DL-4605;DL-4605;ja;sprachmodell;0.700;ja
+D;D28;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;bestell_nr;B-SZ-1228;B-SZ-1228;ja;sprachmodell;0.700;ja
+D;D28;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;lieferant_name;Druckerei Lange GmbH;Druckerei Lange GmbH;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;0;lieferant_strasse;Hafenstraße 9;Hafenstraße 9;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;0;lieferant_plz;20457;20457;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;0;lieferant_ort;Hamburg;Hamburg;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;0;lieferant_ust_idnr;DE359172640;DE359172640;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;lieferant_iban;DE62200411110312459987;DE62200411110312459987;ja;sprachmodell;0.700;ja
+D;D28;scan;nein;0;lieferant_bic;COBADEHD001;COBADEHD001;ja;sprachmodell;0.700;nein
+D;D28;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;0;netto;378.00;378.00;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;steuer;71.82;71.82;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;0;brutto;469.82;469.82;ja;sprachmodell;0.700;ja
+D;D28;scan;nein;0;faellig_am;2026-11-19;2026-11-19;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;1;artikel_nr;D-30;D-30;ja;sprachmodell;0.700;nein
+D;D28;scan;nein;1;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;1;menge;2;2;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D28;scan;nein;1;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D28;scan;nein;1;netto;378.00;378.00;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;rechnungsnummer;LN-2026-0705;LN-2026-0705;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;bestell_nr;B-SZ-1229;B-SZ-1229;ja;sprachmodell;0.700;ja
+D;D29;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;lieferant_name;Laborbedarf Neumann GmbH;Laborbedarf Neumann GmbH;ja;sprachmodell;1.000;nein
+D;D29;scan;nein;0;lieferant_strasse;Am Wissenschaftspark 3;Am Wissenschaftspark 3;ja;sprachmodell;0.700;nein
+D;D29;scan;nein;0;lieferant_plz;44227;44227;ja;sprachmodell;0.700;nein
+D;D29;scan;nein;0;lieferant_ort;Dortmund;Dortmund;ja;sprachmodell;0.700;nein
+D;D29;scan;nein;0;lieferant_ust_idnr;DE138590471;DE138590471;ja;sprachmodell;0.700;ja
+D;D29;scan;nein;0;lieferant_iban;DE11500105170648489811;DE11500105170648489811;ja;sprachmodell;0.300;ja
+D;D29;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;0.700;nein
+D;D29;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D29;scan;nein;0;netto;462.00;462.00;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;steuer;87.78;87.78;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;brutto;549.78;549.78;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;0.700;nein
+D;D29;scan;nein;1;artikel_nr;L-120;E-120;nein;sprachmodell;0.300;nein
+D;D29;scan;nein;1;bezeichnung;Pipettenspitzen 1000 µl, 960 Stück;Pipettenspitzen 1000 µl, 960 Stück;ja;sprachmodell;0.700;ja
+D;D29;scan;nein;1;menge;12;12;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;0.700;nein
+D;D29;scan;nein;1;einzelpreis;38.50;38.50;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D29;scan;nein;1;netto;462.00;462.00;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;rechnungsnummer;HO-77306;HO-77306;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;bestell_nr;B-SZ-1230;B-SZ-1230;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;Elektro Hoffmann GmbH & Co. KG;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;lieferant_iban;DE72760260000889012733;DE72760260000889012733;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;lieferant_bic;GENODEF1N02;GENODEF1N02;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;0;netto;491.40;491.40;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;0;steuer;93.37;93.37;ja;sprachmodell;0.700;ja
+D;D30;scan;nein;0;brutto;584.77;584.77;ja;sprachmodell;0.700;ja
+D;D30;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;1;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;1;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;1;menge;12;12;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;1;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;1;netto;414.00;414.00;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;2;artikel_nr;E-310;E-310;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;2;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;2;menge;6;6;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D30;scan;nein;2;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D30;scan;nein;2;netto;77.40;77.40;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;rechnungsnummer;RE-2026-1209;RE-2026-1209;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;bestell_nr;B-SZ-1231;B-SZ-1231;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;0;netto;876.00;876.00;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;0;steuer;166.44;166.44;ja;sprachmodell;0.700;ja
+D;D31;scan;nein;0;brutto;1082.44;1042.44;nein;sprachmodell;0.700;ja
+D;D31;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;1;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;1;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;1;menge;4;4;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D31;scan;nein;1;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D31;scan;nein;1;netto;876.00;876.00;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;rechnungsnummer;WB-26-3507;WB-26-3507;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;bestell_nr;B-SZ-1232;B-SZ-1232;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;lieferant_name;Technikhandel Weber GmbH;Technikhandel Weber GmbH;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;0;netto;845.00;845.00;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;0;steuer;160.55;160.55;ja;sprachmodell;0.700;ja
+D;D32;scan;nein;0;brutto;1005.55;1005.55;ja;sprachmodell;0.700;ja
+D;D32;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;1;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;1;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;1;menge;5;5;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D32;scan;nein;1;einzelpreis;169.00;169.00;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D32;scan;nein;1;netto;845.00;845.00;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;rechnungsnummer;LN-2026-0706;LN-2026-0706;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;bestell_nr;B-SZ-1233;B-SZ-1233;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;lieferant_name;Laborbedarf Neumann GmbH;Laborbedarf Neumann GmbH;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;0;lieferant_strasse;Am Wissenschaftspark 3;Am Wissenschaftspark 3;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;0;lieferant_plz;44227;44227;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;0;lieferant_ort;Dortmund;Dortmund;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;0;lieferant_ust_idnr;DE138590471;DE138590471;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;lieferant_iban;DE94300209001593577530;DE94300209001593577530;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;lieferant_bic;DUSSDEDDXXX;DUSSDEDDXXX;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;0;netto;4211.00;4211.00;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;steuer;800.09;800.09;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;brutto;5011.09;5011.09;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;1;artikel_nr;L-120;L-120;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;1;bezeichnung;Pipettenspitzen 1000 µl, 960 Stück;Pipettenspitzen 1000 µl, 960 Stück;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;1;menge;6;6;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;1;einzelpreis;38.50;38.50;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;1;netto;231.00;231.00;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;2;artikel_nr;L-900;L-900;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;2;bezeichnung;Laborzentrifuge, Tischgerät;Laborzentrifuge, Tischgerät;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;2;menge;1;1;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D33;scan;nein;2;einzelpreis;3980.00;3980.00;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D33;scan;nein;2;netto;3980.00;3980.00;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;rechnungsnummer;HO-77307;HO-77307;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;bestell_nr;B-SZ-1234;B-SZ-1234;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;lieferant_name;Elektro Hoffmann GmbH & Co. KG;Elektro Hoffmann GmbH & Co. KG;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;0;lieferant_strasse;Industriestraße 17;Industriestraße 17;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;0;lieferant_plz;90411;90411;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;0;lieferant_ort;Nürnberg;Nürnberg;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;0;lieferant_ust_idnr;DE402718368;DE402718368;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;lieferant_iban;DE72760260000889012733;DE72760260000889012733;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;lieferant_bic;GENODEF1N02;GENODEF1N02;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;0;netto;765.00;765.00;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;steuer;145.35;145.35;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;brutto;925.35;925.35;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;1;artikel_nr;E-500;E-500;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;1;bezeichnung;Industriestaubsauger 30 l;Industriestaubsauger 30 l;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;1;menge;1;1;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;1;einzelpreis;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;1;netto;489.00;489.00;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;2;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;2;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;2;menge;8;8;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D34;scan;nein;2;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D34;scan;nein;2;netto;276.00;276.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;rechnungsnummer;DL-4606;DL-4606;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;bestell_nr;B-SZ-1235;B-SZ-1235;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;lieferant_name;Druckerei Lange GmbH;Druckerei Lange GmbH;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;0;lieferant_strasse;Hafenstraße 9;Hafenstraße 9;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;0;lieferant_plz;20457;20457;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;0;lieferant_ort;Hamburg;Hamburg;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;0;lieferant_ust_idnr;DE359172640;DE359172640;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;lieferant_iban;DE62200411110312459987;DE62200411110312459987;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;lieferant_bic;COBADEHD001;COBADEHD001;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;0;netto;1103.90;1103.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;brutto;1306.56;1306.56;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;0;faellig_am;2026-11-19;2026-11-19;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;1;artikel_nr;A-1001;A-1001;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;1;bezeichnung;Kopierpapier A4, 500 Blatt;Kopierpapier A4, 500 Blatt;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;1;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;1;einzelpreis;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;1;netto;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;2;artikel_nr;A-1002;A-1002;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;2;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;2;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;2;einzelpreis;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;2;netto;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;3;artikel_nr;A-1004;A-1004;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;3;bezeichnung;Ordner breit, blau;Ordner breit, blau;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;3;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;3;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;3;einzelpreis;2.90;2.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;3;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;3;netto;2.90;2.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;4;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;4;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;4;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;4;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;4;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;4;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;4;netto;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;5;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;5;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;5;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;5;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;5;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;5;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;5;netto;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;6;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;6;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;6;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;6;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;6;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;6;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;6;netto;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;7;artikel_nr;A-3001;A-3001;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;7;bezeichnung;Bürostuhl ergonomisch;Bürostuhl ergonomisch;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;7;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;7;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;7;einzelpreis;289.00;289.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;7;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;7;netto;289.00;289.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;8;artikel_nr;A-5001;A-5001;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;8;bezeichnung;Fachbuch Umsatzsteuerrecht 2026;Fachbuch Umsatzsteuerrecht 2026;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;8;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;8;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;8;einzelpreis;59.00;59.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;8;steuersatz;7;7;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;8;netto;59.00;59.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;9;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;9;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;9;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;9;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;9;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;9;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;9;netto;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;10;artikel_nr;E-310;E-310;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;10;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;10;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;10;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;10;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;10;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;10;netto;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;11;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;11;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;11;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;11;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;11;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;11;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;11;netto;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;12;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;12;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;12;menge;1;1;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;12;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D35;pdf;nein;12;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;12;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D35;pdf;nein;12;netto;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;rechnungsnummer;RE-2026-1210;RE-2026-1210;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;bestell_nr;B-SZ-1236;B-SZ-1236;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;lieferant_name;Musterbedarf Schmitz GmbH;Musterbedarf Schmitz GmbH;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;0;lieferant_strasse;Hansaring 12;Hansaring 12;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;0;lieferant_plz;50670;50670;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;0;lieferant_ort;Köln;Köln;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;0;lieferant_ust_idnr;DE315286408;DE315286408;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;lieferant_iban;DE89370400440532013000;DE89370400440532013000;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;lieferant_bic;COBADEFFXXX;COBADEFFXXX;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;0;netto;4415.60;4415.60;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;brutto;5226.24;5226.24;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;1;artikel_nr;A-1001;A-1001;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;1;bezeichnung;Kopierpapier A4, 500 Blatt;Kopierpapier A4, 500 Blatt;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;1;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;1;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;1;einzelpreis;4.80;4.80;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;1;netto;19.20;19.20;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;2;artikel_nr;A-1002;A-1002;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;2;bezeichnung;Toner schwarz, Laserdrucker;Toner schwarz, Laserdrucker;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;2;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;2;einzelpreis;69.90;69.90;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;2;netto;279.60;279.60;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;3;artikel_nr;A-1004;A-1004;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;3;bezeichnung;Ordner breit, blau;Ordner breit, blau;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;3;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;3;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;3;einzelpreis;2.90;2.90;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;3;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;3;netto;11.60;11.60;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;4;artikel_nr;A-2002;A-2002;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;4;bezeichnung;Monitor 27 Zoll;Monitor 27 Zoll;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;4;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;4;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;4;einzelpreis;219.00;219.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;4;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;4;netto;876.00;876.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;5;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;5;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;5;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;5;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;5;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;5;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;5;netto;596.00;596.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;6;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;6;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;6;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;6;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;6;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;6;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;6;netto;199.60;199.60;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;7;artikel_nr;A-3001;A-3001;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;7;bezeichnung;Bürostuhl ergonomisch;Bürostuhl ergonomisch;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;7;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;7;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;7;einzelpreis;289.00;289.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;7;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;7;netto;1156.00;1156.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;8;artikel_nr;A-5001;A-5001;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;8;bezeichnung;Fachbuch Umsatzsteuerrecht 2026;Fachbuch Umsatzsteuerrecht 2026;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;8;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;8;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;8;einzelpreis;59.00;59.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;8;steuersatz;7;7;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;8;netto;236.00;236.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;9;artikel_nr;E-200;E-200;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;9;bezeichnung;LED-Panel 60x60;LED-Panel 60x60;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;9;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;9;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;9;einzelpreis;34.50;34.50;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;9;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;9;netto;138.00;138.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;10;artikel_nr;E-310;E-310;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;10;bezeichnung;Verlängerungskabel 5 m;Verlängerungskabel 5 m;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;10;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;10;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;10;einzelpreis;12.90;12.90;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;10;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;10;netto;51.60;51.60;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;11;artikel_nr;D-30;D-30;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;11;bezeichnung;Roll-up 85x200;Roll-up 85x200;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;11;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;11;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;11;einzelpreis;189.00;189.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;11;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;11;netto;756.00;756.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;12;artikel_nr;D-10;D-10;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;12;bezeichnung;Visitenkarten, 250 Stück;Visitenkarten, 250 Stück;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;12;menge;4;4;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;12;einheit;Pack;Pack;ja;sprachmodell;1.000;nein
+D;D36;pdf;nein;12;einzelpreis;24.00;24.00;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;12;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D36;pdf;nein;12;netto;96.00;96.00;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;rechnungsnummer;WB-26-3508;WB-26-3508;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;rechnungsdatum;2026-11-05;2026-11-05;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;leistungsdatum;2026-11-03;2026-11-03;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;bestell_nr;B-SZ-1237;B-SZ-1237;ja;sprachmodell;0.700;ja
+D;D37;pdf;nein;0;waehrung;EUR;EUR;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;lieferant_name;Technikhandel Weber GmbH;TECHNIKHANDEL WEBER GMBH;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;0;lieferant_strasse;Leopoldstraße 51;Leopoldstraße 51;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;0;lieferant_plz;80802;80802;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;0;lieferant_ort;München;München;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;0;lieferant_ust_idnr;DE273059180;DE273059180;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;lieferant_iban;DE32600501017402891555;DE32600501017402891555;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;lieferant_bic;SOLADEST600;SOLADEST600;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;0;empfaenger_name;Beispiel Handels GmbH;Beispiel Handels GmbH;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;0;netto;597.40;597.40;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;steuer;113.51;113.51;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;brutto;735.91;735.91;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;0;faellig_am;2026-12-05;2026-12-05;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;1;artikel_nr;A-2004;A-2004;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;1;bezeichnung;Tastatur und Maus, Set;Tastatur und Maus, Set;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;1;menge;6;6;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;1;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;1;einzelpreis;49.90;49.90;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;1;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;1;netto;299.40;299.40;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;2;artikel_nr;A-2003;A-2003;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;2;bezeichnung;USB-C-Dockingstation;USB-C-Dockingstation;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;2;menge;2;2;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;2;einheit;Stück;Stück;ja;sprachmodell;1.000;nein
+D;D37;pdf;nein;2;einzelpreis;149.00;149.00;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;2;steuersatz;19;19;ja;sprachmodell;1.000;ja
+D;D37;pdf;nein;2;netto;298.00;298.00;ja;sprachmodell;1.000;ja

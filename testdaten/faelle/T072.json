@@ -1,0 +1,105 @@
+{
+  "fall_id": "T072",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0151",
+    "lieferanten_nr": "K-10032",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2410",
+    "rechnungsdatum": "2026-08-11",
+    "leistungsdatum": "2026-08-07",
+    "bestell_nr": "B-2026-0151",
+    "lieferant": {
+      "name": "Hein",
+      "strasse": "Roberto-Weihmann-Gasse 1-8",
+      "plz": "59696",
+      "ort": "Hainichen",
+      "land": "DE",
+      "ust_idnr": "DE587184538",
+      "iban": "DE39160529751613696816",
+      "bic": "JXKHDEVKE6H"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 7,
+        "einheit": "Pack",
+        "einzelpreis": "8.20",
+        "steuersatz": 19,
+        "netto": "57.40"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "782.17",
+        "steuersatz": 19,
+        "netto": "782.17"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 90,
+        "einheit": "Pack",
+        "einzelpreis": "4.08",
+        "steuersatz": 19,
+        "netto": "367.20"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-5001",
+        "bezeichnung": "Fachbuch Umsatzsteuerrecht",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "61.80",
+        "steuersatz": 7,
+        "netto": "309.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-25",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "309.00",
+        "steuer": "21.63"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "1206.77",
+        "steuer": "229.29"
+      }
+    ],
+    "netto": "1515.77",
+    "steuer": "250.92",
+    "brutto": "1766.69"
+  }
+}

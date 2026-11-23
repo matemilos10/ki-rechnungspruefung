@@ -1,0 +1,80 @@
+{
+  "fall_id": "T123",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0198",
+    "lieferanten_nr": "K-10041",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002348",
+    "rechnungsdatum": "2026-09-05",
+    "leistungsdatum": "2026-08-31",
+    "bestell_nr": "B-2026-0198",
+    "lieferant": {
+      "name": "Fechner KG",
+      "strasse": "Felix-Börner-Platz 15/36",
+      "plz": "55719",
+      "ort": "Peine",
+      "land": "DE",
+      "ust_idnr": "DE790088663",
+      "iban": "DE71565431027868144739",
+      "bic": "JWPGDEHIE2L"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "209.06",
+        "steuersatz": 19,
+        "netto": "1463.42"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "1121.50",
+        "steuersatz": 19,
+        "netto": "2243.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-10-05",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "3706.42",
+        "steuer": "704.22"
+      }
+    ],
+    "netto": "3706.42",
+    "steuer": "704.22",
+    "brutto": "4410.64"
+  }
+}

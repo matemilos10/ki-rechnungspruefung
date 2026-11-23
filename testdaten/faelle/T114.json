@@ -1,0 +1,100 @@
+{
+  "fall_id": "T114",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0033",
+    "lieferanten_nr": "K-10007",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002344",
+    "rechnungsdatum": "2026-09-17",
+    "leistungsdatum": "2026-09-17",
+    "bestell_nr": "B-2026-0033",
+    "lieferant": {
+      "name": "Keudel AG",
+      "strasse": "Hölzenbecherplatz 98-14",
+      "plz": "12411",
+      "ort": "Guben",
+      "land": "DE",
+      "ust_idnr": "DE551769551",
+      "iban": "DE42493534874016400524",
+      "bic": "FXORDE19AHE"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "586.24",
+        "steuersatz": 19,
+        "netto": "3517.44"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 16,
+        "einheit": "Stück",
+        "einzelpreis": "45.97",
+        "steuersatz": 19,
+        "netto": "735.52"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 14,
+        "einheit": "Stück",
+        "einzelpreis": "25.40",
+        "steuersatz": 19,
+        "netto": "355.60"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "297.01",
+        "steuersatz": 19,
+        "netto": "891.03"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-10-01",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "5499.59",
+        "steuer": "1044.92"
+      }
+    ],
+    "netto": "5499.59",
+    "steuer": "1044.92",
+    "brutto": "6544.51"
+  }
+}

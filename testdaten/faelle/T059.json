@@ -1,0 +1,85 @@
+{
+  "fall_id": "T059",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0044",
+    "lieferanten_nr": "K-10010",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2848",
+    "rechnungsdatum": "2026-07-29",
+    "leistungsdatum": "2026-07-25",
+    "bestell_nr": "B-2026-0044",
+    "lieferant": {
+      "name": "Johann",
+      "strasse": "Patbergring 6-7",
+      "plz": "82366",
+      "ort": "Schwandorf",
+      "land": "DE",
+      "ust_idnr": "DE493497229",
+      "iban": "DE07946804436995777387",
+      "bic": "ZZXFDEFS6VF"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-5001",
+        "bezeichnung": "Fachbuch Umsatzsteuerrecht",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "86.54",
+        "steuersatz": 7,
+        "netto": "432.70"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 20,
+        "einheit": "Stück",
+        "einzelpreis": "18.89",
+        "steuersatz": 19,
+        "netto": "377.80"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-08-12",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "432.70",
+        "steuer": "30.29"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "377.80",
+        "steuer": "71.78"
+      }
+    ],
+    "netto": "810.50",
+    "steuer": "102.07",
+    "brutto": "912.57"
+  }
+}

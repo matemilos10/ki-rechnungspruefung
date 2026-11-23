@@ -1,0 +1,80 @@
+{
+  "fall_id": "T121",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0174",
+    "lieferanten_nr": "K-10037",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002378",
+    "rechnungsdatum": "2026-10-03",
+    "leistungsdatum": "2026-09-28",
+    "bestell_nr": "B-2026-0174",
+    "lieferant": {
+      "name": "Plath",
+      "strasse": "Carstenallee 947",
+      "plz": "61375",
+      "ort": "Lübeck",
+      "land": "DE",
+      "ust_idnr": "DE688007972",
+      "iban": "DE49068536153051522047",
+      "bic": "WEYWDE42AFB"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 15,
+        "einheit": "Stück",
+        "einzelpreis": "22.09",
+        "steuersatz": 19,
+        "netto": "331.35"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 22,
+        "einheit": "Stück",
+        "einzelpreis": "76.88",
+        "steuersatz": 19,
+        "netto": "1691.36"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-02",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "2022.71",
+        "steuer": "384.31"
+      }
+    ],
+    "netto": "2022.71",
+    "steuer": "384.31",
+    "brutto": "2407.02"
+  }
+}

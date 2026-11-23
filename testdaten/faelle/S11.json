@@ -1,0 +1,76 @@
+{
+  "fall_id": "S11",
+  "testsatz": "B",
+  "titel": "Dublette während der Klärung",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "dublette"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "DL-4480 liegt bereits in Klärung"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0702",
+    "lieferanten_nr": "K-90007",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "DL-4480",
+    "rechnungsdatum": "2026-10-30",
+    "leistungsdatum": "2026-10-28",
+    "bestell_nr": "B-SZ-0702",
+    "lieferant": {
+      "name": "Druckerei Lange GmbH",
+      "strasse": "Hafenstraße 9",
+      "plz": "20457",
+      "ort": "Hamburg",
+      "land": "DE",
+      "ust_idnr": "DE359172640",
+      "iban": "DE62200411110312459987",
+      "bic": "COBADEHD001"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "D-40",
+        "bezeichnung": "Plakat A1, 50 Stück",
+        "menge": 6,
+        "einheit": "Pack",
+        "einzelpreis": "89.00",
+        "steuersatz": 19,
+        "netto": "534.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-13",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "534.00",
+        "steuer": "101.46"
+      }
+    ],
+    "netto": "534.00",
+    "steuer": "101.46",
+    "brutto": "635.46"
+  }
+}

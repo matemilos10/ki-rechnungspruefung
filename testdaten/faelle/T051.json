@@ -1,0 +1,70 @@
+{
+  "fall_id": "T051",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0053",
+    "lieferanten_nr": "K-10012",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02507",
+    "rechnungsdatum": "2026-08-19",
+    "leistungsdatum": "2026-08-16",
+    "bestell_nr": "B-2026-0053",
+    "lieferant": {
+      "name": "Mülichen",
+      "strasse": "Weitzelplatz 9/8",
+      "plz": "47143",
+      "ort": "Hoyerswerda",
+      "land": "DE",
+      "ust_idnr": "DE412446632",
+      "iban": "DE10581223623166587603",
+      "bic": "NMYSDEBY4AW"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "269.96",
+        "steuersatz": 19,
+        "netto": "1619.76"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-09-18",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "1619.76",
+        "steuer": "307.75"
+      }
+    ],
+    "netto": "1619.76",
+    "steuer": "307.75",
+    "brutto": "1927.51"
+  }
+}

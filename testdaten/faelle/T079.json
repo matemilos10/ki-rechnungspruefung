@@ -1,0 +1,82 @@
+{
+  "fall_id": "T079",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "gesperrter_lieferant",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "gesperrt",
+    "verletzte_pruefungen": [
+      "lieferant_iban"
+    ],
+    "beschreibung": "Lieferant ist im Stamm gesperrt"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0207",
+    "lieferanten_nr": "K-10043",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2664",
+    "rechnungsdatum": "2026-07-17",
+    "leistungsdatum": "2026-07-14",
+    "bestell_nr": "B-2026-0207",
+    "lieferant": {
+      "name": "Stiffel Plath GmbH",
+      "strasse": "Kristin-Ehlert-Straße 1",
+      "plz": "42253",
+      "ort": "Paderborn",
+      "land": "DE",
+      "ust_idnr": "DE734408316",
+      "iban": "DE64414384249818299229",
+      "bic": "XTKSDECBFCQ"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "182.45",
+        "steuersatz": 19,
+        "netto": "364.90"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 8,
+        "einheit": "Pack",
+        "einzelpreis": "7.39",
+        "steuersatz": 19,
+        "netto": "59.12"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-15",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "424.02",
+        "steuer": "80.56"
+      }
+    ],
+    "netto": "424.02",
+    "steuer": "80.56",
+    "brutto": "504.58"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "fall_id": "T010",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0006",
+    "lieferanten_nr": "K-10002",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002469",
+    "rechnungsdatum": "2026-09-27",
+    "leistungsdatum": "2026-09-27",
+    "bestell_nr": "B-2026-0006",
+    "lieferant": {
+      "name": "Vollbrecht",
+      "strasse": "Vincent-Kramer-Ring 1503",
+      "plz": "64139",
+      "ort": "Freudenstadt",
+      "land": "DE",
+      "ust_idnr": "DE831978579",
+      "iban": "DE77669784801845146270",
+      "bic": "XXIQDEL6GT6"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "27.22",
+        "steuersatz": 19,
+        "netto": "108.88"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-26",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "108.88",
+        "steuer": "20.69"
+      }
+    ],
+    "netto": "108.88",
+    "steuer": "20.69",
+    "brutto": "129.57"
+  }
+}

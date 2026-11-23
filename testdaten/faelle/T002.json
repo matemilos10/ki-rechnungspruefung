@@ -1,0 +1,92 @@
+{
+  "fall_id": "T002",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "ungueltige_ust_idnr",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "steuerlich"
+    ],
+    "beschreibung": "USt-IdNr. mit falscher Prüfziffer (DE205705920 statt DE205705929)"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0160",
+    "lieferanten_nr": "K-10033",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2709",
+    "rechnungsdatum": "2026-07-26",
+    "leistungsdatum": "2026-07-24",
+    "bestell_nr": "B-2026-0160",
+    "lieferant": {
+      "name": "Pergande",
+      "strasse": "Killerweg 331",
+      "plz": "32921",
+      "ort": "Sebnitz",
+      "land": "DE",
+      "ust_idnr": "DE205705920",
+      "iban": "DE11779979955271774490",
+      "bic": "LQCJDE32CDX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 15,
+        "einheit": "Stück",
+        "einzelpreis": "52.45",
+        "steuersatz": 19,
+        "netto": "786.75"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 81,
+        "einheit": "Pack",
+        "einzelpreis": "5.76",
+        "steuersatz": 19,
+        "netto": "466.56"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "344.48",
+        "steuersatz": 19,
+        "netto": "1033.44"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-08-09",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "2286.75",
+        "steuer": "434.48"
+      }
+    ],
+    "netto": "2286.75",
+    "steuer": "434.48",
+    "brutto": "2721.23"
+  }
+}

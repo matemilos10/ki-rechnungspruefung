@@ -1,0 +1,539 @@
+{
+  "name": "H2 Wissensbasis einlesen",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "fromJson",
+        "binaryPropertyName": "datei",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        -288,
+        0
+      ],
+      "id": "19b8c260-1db9-424e-adcd-8b10d439fd08",
+      "name": "JSON auslesen"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- H2, Knoten \"Alte Abschnitte löschen\" (Postgres, DB wissen_pflege)\n-- Die Wissensbasis wird bei jedem Einlesen vollständig ersetzt,\n-- damit keine Abschnitte einer älteren Gesetzesfassung übrig bleiben.\nDELETE FROM wissen.kb_steuerrecht;\n",
+        "options": {
+          "queryBatching": "independently"
+        }
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.8,
+      "position": [
+        128,
+        -224
+      ],
+      "id": "6996ab65-49b1-4fc7-a42d-a16e2b1cc8f9",
+      "name": "Alte Abschnitte löschen",
+      "executeOnce": true,
+      "credentials": {
+        "postgres": {
+          "id": "tPnCFWNAiziFcoAh",
+          "name": "DB wissen_pflege"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// H2, Knoten \"Abschnitte aufteilen\" (Mode: Run Once for All Items)\n// Macht aus der hochgeladenen Datei kb_steuerrecht.json einen Eintrag je Abschnitt.\n// Prüft vorab, dass jeder Abschnitt Text, chunk_id und Fundstelle hat (Regel 6).\nconst abschnitte = $('JSON auslesen').first().json.data;\nif (!Array.isArray(abschnitte) || abschnitte.length === 0) throw new Error('Datei enthält keine Abschnitte');\n\nconst ids = new Set();\nfor (const a of abschnitte) {\n  const m = a.metadata ?? {};\n  if (!a.text || !m.chunk_id || !m.fundstelle) throw new Error(`Abschnitt unvollständig: ${JSON.stringify(a).slice(0, 200)}`);\n  if (ids.has(m.chunk_id)) throw new Error(`chunk_id doppelt: ${m.chunk_id}`);\n  ids.add(m.chunk_id);\n}\nreturn abschnitte.map((a) => ({ json: { text: a.text, metadata: a.metadata } }));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        320,
+        -224
+      ],
+      "id": "32a04b12-81d2-47e8-86f3-172327ab23e6",
+      "name": "Abschnitte aufteilen"
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "tableName": "kb_steuerrecht",
+        "options": {
+          "columnNames": {
+            "values": {}
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePGVector",
+      "typeVersion": 1.4,
+      "position": [
+        544,
+        -384
+      ],
+      "id": "9855b388-bed0-4d19-b812-51d8bca35878",
+      "name": "In Wissensbasis speichern",
+      "credentials": {
+        "postgres": {
+          "id": "tPnCFWNAiziFcoAh",
+          "name": "DB wissen_pflege"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "nomic-embed-text:latest"
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOllama",
+      "typeVersion": 1,
+      "position": [
+        544,
+        -160
+      ],
+      "id": "06a3a0f9-b1ec-49bc-a6b7-23de384acdca",
+      "name": "Embeddings Ollama",
+      "credentials": {
+        "ollamaApi": {
+          "id": "xOj3Fz7ogPT8PBp6",
+          "name": "Ollama lokal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonMode": "expressionData",
+        "jsonData": "={{ $json.text }}",
+        "textSplittingMode": "custom",
+        "options": {
+          "metadata": {
+            "metadataValues": [
+              {
+                "name": "chunk_id",
+                "value": "={{ $json.metadata.chunk_id }}"
+              },
+              {
+                "name": "fundstelle",
+                "value": "={{ $json.metadata.fundstelle  }}"
+              },
+              {
+                "name": "quelle",
+                "value": "={{ $json.metadata.quelle }}"
+              },
+              {
+                "name": "stand",
+                "value": "={{ $json.metadata.stand }}"
+              }
+            ]
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        720,
+        -224
+      ],
+      "id": "e513fed4-8435-4bbf-ba55-0ad69fb042de",
+      "name": "Default Data Loader"
+    },
+    {
+      "parameters": {
+        "chunkSize": 4000,
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        816,
+        -80
+      ],
+      "id": "3b010c1d-42cd-4d68-8a43-ef6d684f5dbb",
+      "name": "Recursive Character Text Splitter"
+    },
+    {
+      "parameters": {
+        "formTitle": "Wissensbasis einlesen",
+        "formDescription": "Steuerrecht: Datei kb_steuerrecht.json. Klärung: Datei kb_klaerung_dokumente.json, die abgeschlossenen Klärfälle werden automatisch aus der Datenbank ergänzt. Die gewählte Wissensbasis wird vollständig ersetzt.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "datei",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".json",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Wissensbasis",
+              "fieldType": "dropdown",
+              "fieldName": "wissensbasis",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Steuerrecht"
+                  },
+                  {
+                    "option": "Klärung"
+                  }
+                ]
+              },
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.6,
+      "position": [
+        -448,
+        0
+      ],
+      "id": "d8cba381-8316-49ab-8640-f69ada971b75",
+      "name": "Datei hochladen",
+      "webhookId": "b45a6d42-84bc-46cb-a90d-79af33f2522b"
+    },
+    {
+      "parameters": {
+        "mode": "expression",
+        "numberOutputs": 2,
+        "output": "={{ String($('Datei hochladen').first().json.wissensbasis).trim() === 'Klärung' ? 1 : 0 }}"
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.5,
+      "position": [
+        -96,
+        0
+      ],
+      "id": "7b61df26-974f-4efc-a66a-c03489f0a366",
+      "name": "Welche Wissensbasis"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- H2, Knoten \"Klärfälle laden\" (Postgres, DB wissen_pflege, Settings: Always Output Data an)\n-- Liest abgeschlossene Klärfälle (Rechnung gebucht oder abgelehnt, letzte Entscheidung)\n-- als Abschnitte für kb_klaerung. Ohne Namen der entscheidenden Person (G17):\n-- wissen_pflege darf die Spalte entschieden_von gar nicht lesen.\n-- Befunde: die des letzten Prüfdurchlaufs vor der Entscheidung.\nSELECT jsonb_build_object(\n  'text',\n    'Abgeschlossener Klärfall: Rechnung ' || coalesce(r.rechnungsnummer, r.dateiname)\n    || coalesce(' von Lieferant ' || r.lieferanten_nr, '')\n    || coalesce(' mit Bestellung ' || r.bestell_nr, ' ohne Bestellbezug') || '. '\n    || 'Befunde: ' || coalesce(b.befunde, 'keine gespeichert') || '. '\n    || 'Entscheidung: ' || e.art || ' am ' || to_char(e.entschieden_am, 'DD.MM.YYYY') || '. '\n    || 'Begründung: ' || coalesce(e.begruendung, 'keine') || '. '\n    || 'Ergebnis: Rechnung ' || r.status || '.',\n  'metadata', jsonb_build_object(\n    'chunk_id', 'klaerfall-' || e.id,\n    'fundstelle', 'Abgeschlossener Klärfall vom ' || to_char(e.entschieden_am, 'DD.MM.YYYY')\n                  || ' (Rechnung ' || coalesce(r.rechnungsnummer, r.dateiname) || ')',\n    'quelle', 'Abgeschlossene Klärfälle',\n    'stand', to_char(now(), 'DD.MM.YYYY'))\n) AS abschnitt\nFROM app.entscheidungen e\nJOIN app.rechnungen r ON r.id = e.rechnung_id\nLEFT JOIN LATERAL (\n  SELECT string_agg(p.pruefung || coalesce(' (' || (p.details->>'befund') || ')', ''), '; ' ORDER BY p.id) AS befunde\n  FROM app.pruefergebnisse p\n  WHERE p.rechnung_id = r.id AND p.status <> 'OK'\n    AND p.details->>'durchlauf_id' = (SELECT q.details->>'durchlauf_id' FROM app.pruefergebnisse q\n                                       WHERE q.rechnung_id = r.id AND q.geprueft_am <= e.entschieden_am\n                                       ORDER BY q.id DESC LIMIT 1)\n) b ON true\nWHERE r.status IN ('gebucht', 'abgelehnt')\n  AND e.id = (SELECT max(x.id) FROM app.entscheidungen x WHERE x.rechnung_id = e.rechnung_id)\nORDER BY e.id;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.8,
+      "position": [
+        128,
+        208
+      ],
+      "id": "ea3d9669-74e4-4ce5-ae14-a25b8be49d51",
+      "name": "Klärfälle laden",
+      "alwaysOutputData": true,
+      "credentials": {
+        "postgres": {
+          "id": "tPnCFWNAiziFcoAh",
+          "name": "DB wissen_pflege"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "-- H2, Knoten \"Klärung löschen\" (Postgres, DB wissen_pflege, Settings: Execute Once an)\n-- Die Wissensbasis kb_klaerung wird bei jedem Einlesen vollständig ersetzt.\nDELETE FROM wissen.kb_klaerung;",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.8,
+      "position": [
+        320,
+        208
+      ],
+      "id": "629c293d-b62b-414b-afd7-bd881669fd10",
+      "name": "Klärung löschen",
+      "executeOnce": true,
+      "credentials": {
+        "postgres": {
+          "id": "tPnCFWNAiziFcoAh",
+          "name": "DB wissen_pflege"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// H2, Knoten \"Klärung zusammenführen\" (Mode: Run Once for All Items)\n// Führt die Abschnitte aus der hochgeladenen Datei (Prüfrichtlinien, Anleitung)\n// und die abgeschlossenen Klärfälle aus der Datenbank zusammen und prüft,\n// dass jeder Abschnitt Text, chunk_id und Fundstelle hat.\nconst datei = $('JSON auslesen').first().json.data ?? [];\nconst faelle = $('Klärfälle laden').all().map((i) => i.json.abschnitt).filter(Boolean);\nconst alle = [...datei, ...faelle];\nif (!datei.length) throw new Error('Die Datei enthält keine Abschnitte (kb_klaerung_dokumente.json hochladen)');\nconst ids = new Set();\nfor (const a of alle) {\n  const m = a.metadata ?? {};\n  if (!a.text || !m.chunk_id || !m.fundstelle) throw new Error(`Abschnitt unvollständig: ${JSON.stringify(a).slice(0, 200)}`);\n  if (ids.has(m.chunk_id)) throw new Error(`chunk_id doppelt: ${m.chunk_id}`);\n  ids.add(m.chunk_id);\n}\nreturn alle.map((a) => ({ json: { text: a.text, metadata: a.metadata } }));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        528,
+        208
+      ],
+      "id": "0fb097f7-9cbd-444a-8ed4-9fdbc59498b8",
+      "name": "Klärung zusammenführen"
+    },
+    {
+      "parameters": {
+        "mode": "insert",
+        "tableName": "kb_klaerung",
+        "options": {
+          "columnNames": {
+            "values": {}
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePGVector",
+      "typeVersion": 1.4,
+      "position": [
+        736,
+        208
+      ],
+      "id": "84e4598e-1f0f-4312-b7f0-acc283d69bed",
+      "name": "In kb_klaerung speichern",
+      "credentials": {
+        "postgres": {
+          "id": "tPnCFWNAiziFcoAh",
+          "name": "DB wissen_pflege"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "nomic-embed-text:latest"
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOllama",
+      "typeVersion": 1,
+      "position": [
+        736,
+        432
+      ],
+      "id": "a9ba05dc-d565-48c2-8726-9e0b522f6abb",
+      "name": "Embeddings Ollama1",
+      "credentials": {
+        "ollamaApi": {
+          "id": "xOj3Fz7ogPT8PBp6",
+          "name": "Ollama lokal"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonMode": "expressionData",
+        "jsonData": "={{ $json.text }}",
+        "textSplittingMode": "custom",
+        "options": {
+          "metadata": {
+            "metadataValues": [
+              {
+                "name": "chunk_id",
+                "value": "={{ $json.metadata.chunk_id }}"
+              },
+              {
+                "name": "fundstelle",
+                "value": "={{ $json.metadata.fundstelle  }}"
+              },
+              {
+                "name": "quelle",
+                "value": "={{ $json.metadata.quelle }}"
+              },
+              {
+                "name": "stand",
+                "value": "={{ $json.metadata.stand }}"
+              }
+            ]
+          }
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.documentDefaultDataLoader",
+      "typeVersion": 1.1,
+      "position": [
+        880,
+        416
+      ],
+      "id": "1da17c8e-b291-4bd6-9638-9a7b5424ffed",
+      "name": "Default Data Loader1"
+    },
+    {
+      "parameters": {
+        "chunkSize": 4000,
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.textSplitterRecursiveCharacterTextSplitter",
+      "typeVersion": 1,
+      "position": [
+        992,
+        560
+      ],
+      "id": "2a2f9f97-ab8d-4f3f-bfcc-24527d87d5b4",
+      "name": "Recursive Character Text Splitter1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "JSON auslesen": {
+      "main": [
+        [
+          {
+            "node": "Welche Wissensbasis",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Alte Abschnitte löschen": {
+      "main": [
+        [
+          {
+            "node": "Abschnitte aufteilen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Abschnitte aufteilen": {
+      "main": [
+        [
+          {
+            "node": "In Wissensbasis speichern",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Ollama": {
+      "ai_embedding": [
+        [
+          {
+            "node": "In Wissensbasis speichern",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader": {
+      "ai_document": [
+        [
+          {
+            "node": "In Wissensbasis speichern",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recursive Character Text Splitter": {
+      "ai_textSplitter": [
+        [
+          {
+            "node": "Default Data Loader",
+            "type": "ai_textSplitter",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Datei hochladen": {
+      "main": [
+        [
+          {
+            "node": "JSON auslesen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Welche Wissensbasis": {
+      "main": [
+        [
+          {
+            "node": "Alte Abschnitte löschen",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Klärfälle laden",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Klärfälle laden": {
+      "main": [
+        [
+          {
+            "node": "Klärung löschen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Klärung löschen": {
+      "main": [
+        [
+          {
+            "node": "Klärung zusammenführen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Klärung zusammenführen": {
+      "main": [
+        [
+          {
+            "node": "In kb_klaerung speichern",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings Ollama1": {
+      "ai_embedding": [
+        [
+          {
+            "node": "In kb_klaerung speichern",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Default Data Loader1": {
+      "ai_document": [
+        [
+          {
+            "node": "In kb_klaerung speichern",
+            "type": "ai_document",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recursive Character Text Splitter1": {
+      "ai_textSplitter": [
+        [
+          {
+            "node": "Default Data Loader1",
+            "type": "ai_textSplitter",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "e3904945-7211-480e-82a1-c51f272d95ca",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "80fd70f2a0ce5104f6dcb268b45339780068d168092efc6584b1d2c1a4cdee24"
+  },
+  "nodeGroups": [],
+  "id": "1uqlX3kYm66HcjdB",
+  "tags": []
+}

@@ -1,0 +1,76 @@
+{
+  "fall_id": "S12",
+  "testsatz": "B",
+  "titel": "Abweichende IBAN",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "iban"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Abweichende IBAN"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0401",
+    "lieferanten_nr": "K-90004",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "WB-26-3355",
+    "rechnungsdatum": "2026-10-27",
+    "leistungsdatum": "2026-10-22",
+    "bestell_nr": "B-SZ-0401",
+    "lieferant": {
+      "name": "Technikhandel Weber GmbH",
+      "strasse": "Leopoldstraße 51",
+      "plz": "80802",
+      "ort": "München",
+      "land": "DE",
+      "ust_idnr": "DE273059180",
+      "iban": "DE12500105170648489890",
+      "bic": "INGDDEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 12,
+        "einheit": "Stück",
+        "einzelpreis": "49.90",
+        "steuersatz": 19,
+        "netto": "598.80"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-26",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "598.80",
+        "steuer": "113.77"
+      }
+    ],
+    "netto": "598.80",
+    "steuer": "113.77",
+    "brutto": "712.57"
+  }
+}

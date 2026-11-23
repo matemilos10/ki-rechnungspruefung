@@ -1,0 +1,92 @@
+{
+  "fall_id": "T047",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "mengenabweichung",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Position 1: Menge 6 statt 5 berechnet"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0167",
+    "lieferanten_nr": "K-10035",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2140",
+    "rechnungsdatum": "2026-09-03",
+    "leistungsdatum": "2026-09-03",
+    "bestell_nr": "B-2026-0167",
+    "lieferant": {
+      "name": "Stiebitz",
+      "strasse": "Herrmannweg 351",
+      "plz": "46291",
+      "ort": "Recklinghausen",
+      "land": "DE",
+      "ust_idnr": "DE455752988",
+      "iban": "DE59652816850542357332",
+      "bic": "ECJZDEG687C"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "46.64",
+        "steuersatz": 19,
+        "netto": "279.84"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 19,
+        "einheit": "Stück",
+        "einzelpreis": "74.03",
+        "steuersatz": 19,
+        "netto": "1406.57"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 57,
+        "einheit": "Pack",
+        "einzelpreis": "4.48",
+        "steuersatz": 19,
+        "netto": "255.36"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-02",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "1941.77",
+        "steuer": "368.94"
+      }
+    ],
+    "netto": "1941.77",
+    "steuer": "368.94",
+    "brutto": "2310.71"
+  }
+}

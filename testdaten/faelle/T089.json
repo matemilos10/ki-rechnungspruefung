@@ -1,0 +1,105 @@
+{
+  "fall_id": "T089",
+  "gruppe": "e-rechnung",
+  "format": "zugferd",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0135",
+    "lieferanten_nr": "K-10028",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "R202602564",
+    "rechnungsdatum": "2026-09-27",
+    "leistungsdatum": "2026-09-24",
+    "bestell_nr": "B-2026-0135",
+    "lieferant": {
+      "name": "Weinhage AG",
+      "strasse": "Wulffring 97",
+      "plz": "90847",
+      "ort": "Beilngries",
+      "land": "DE",
+      "ust_idnr": "DE453514794",
+      "iban": "DE66766177115921249985",
+      "bic": "MTQJDE361GH"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "836.57",
+        "steuersatz": 19,
+        "netto": "4182.85"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-5001",
+        "bezeichnung": "Fachbuch Umsatzsteuerrecht",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "74.19",
+        "steuersatz": 7,
+        "netto": "370.95"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "790.14",
+        "steuersatz": 19,
+        "netto": "1580.28"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 8,
+        "einheit": "Stück",
+        "einzelpreis": "30.60",
+        "steuersatz": 19,
+        "netto": "244.80"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-10-11",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "370.95",
+        "steuer": "25.97"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "6007.93",
+        "steuer": "1141.51"
+      }
+    ],
+    "netto": "6378.88",
+    "steuer": "1167.48",
+    "brutto": "7546.36"
+  }
+}

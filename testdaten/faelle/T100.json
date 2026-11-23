@@ -1,0 +1,90 @@
+{
+  "fall_id": "T100",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0153",
+    "lieferanten_nr": "K-10032",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2412",
+    "rechnungsdatum": "2026-08-20",
+    "leistungsdatum": "2026-08-15",
+    "bestell_nr": "B-2026-0153",
+    "lieferant": {
+      "name": "Hein",
+      "strasse": "Roberto-Weihmann-Gasse 1-8",
+      "plz": "59696",
+      "ort": "Hainichen",
+      "land": "DE",
+      "ust_idnr": "DE587184538",
+      "iban": "DE39160529751613696816",
+      "bic": "JXKHDEVKE6H"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "410.23",
+        "steuersatz": 19,
+        "netto": "2461.38"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 24,
+        "einheit": "Stück",
+        "einzelpreis": "45.16",
+        "steuersatz": 19,
+        "netto": "1083.84"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "77.69",
+        "steuersatz": 19,
+        "netto": "310.76"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-09-03",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "3855.98",
+        "steuer": "732.64"
+      }
+    ],
+    "netto": "3855.98",
+    "steuer": "732.64",
+    "brutto": "4588.62"
+  }
+}

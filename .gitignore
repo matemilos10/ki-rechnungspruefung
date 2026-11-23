@@ -1,0 +1,16 @@
+# Zugangsdaten
+.env
+config/seaweedfs/s3.json
+
+# Daten der Docker-Container
+data/
+volumes/
+
+# Python
+__pycache__/
+.venv/
+
+# Systemdateien
+.DS_Store
+# Sicherungen vor dem Zurücksetzen (groß, lokal behalten)
+evaluation/sicherungen/

@@ -1,0 +1,82 @@
+{
+  "fall_id": "T103",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": "mengenabweichung",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Position 1: Menge 3 statt 2 berechnet"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0165",
+    "lieferanten_nr": "K-10034",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02756",
+    "rechnungsdatum": "2026-09-12",
+    "leistungsdatum": "2026-09-07",
+    "bestell_nr": "B-2026-0165",
+    "lieferant": {
+      "name": "Buchholz Seidel AG",
+      "strasse": "Salzstr. 7",
+      "plz": "59782",
+      "ort": "Meppen",
+      "land": "DE",
+      "ust_idnr": "DE268792903",
+      "iban": "DE36151820377889255466",
+      "bic": "YKVTDEDVEVG"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "572.16",
+        "steuersatz": 19,
+        "netto": "1716.48"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "332.00",
+        "steuersatz": 19,
+        "netto": "996.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-26",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "2712.48",
+        "steuer": "515.37"
+      }
+    ],
+    "netto": "2712.48",
+    "steuer": "515.37",
+    "brutto": "3227.85"
+  }
+}

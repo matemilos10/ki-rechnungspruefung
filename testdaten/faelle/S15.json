@@ -1,0 +1,78 @@
+{
+  "fall_id": "S15",
+  "testsatz": "B",
+  "titel": "Rechnungskorrektur / Gutschrift",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnungskorrektur",
+    "beschreibung": "Rechnungskorrektur / Gutschrift"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0103",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "GS-2026-0012",
+    "rechnungsdatum": "2026-11-03",
+    "leistungsdatum": "2026-10-09",
+    "bestell_nr": "B-SZ-0103",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Rücknahme Monitor 27 Zoll",
+        "menge": -1,
+        "einheit": "Stück",
+        "einzelpreis": "219.00",
+        "steuersatz": 19,
+        "netto": "-219.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-03",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "-219.00",
+        "steuer": "-41.61"
+      }
+    ],
+    "netto": "-219.00",
+    "steuer": "-41.61",
+    "brutto": "-260.61",
+    "bezug": {
+      "rechnungsnummer": "RE-2026-1060",
+      "rechnungsdatum": "2026-10-14"
+    }
+  }
+}

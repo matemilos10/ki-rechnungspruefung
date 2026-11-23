@@ -1,0 +1,70 @@
+{
+  "fall_id": "T092",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0088",
+    "lieferanten_nr": "K-10018",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2560",
+    "rechnungsdatum": "2026-07-21",
+    "leistungsdatum": "2026-07-20",
+    "bestell_nr": "B-2026-0088",
+    "lieferant": {
+      "name": "Huhn Schacht GmbH & Co. KG",
+      "strasse": "Ekaterina-Warmer-Gasse 3341",
+      "plz": "28120",
+      "ort": "Meppen",
+      "land": "DE",
+      "ust_idnr": "DE861256174",
+      "iban": "DE53974034471349361832",
+      "bic": "IECBDEKTS2H"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-5001",
+        "bezeichnung": "Fachbuch Umsatzsteuerrecht",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "64.42",
+        "steuersatz": 7,
+        "netto": "257.68"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-04",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "257.68",
+        "steuer": "18.04"
+      }
+    ],
+    "netto": "257.68",
+    "steuer": "18.04",
+    "brutto": "275.72"
+  }
+}

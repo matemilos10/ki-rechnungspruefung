@@ -1,0 +1,70 @@
+{
+  "fall_id": "T125",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0155",
+    "lieferanten_nr": "K-10033",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2713",
+    "rechnungsdatum": "2026-08-15",
+    "leistungsdatum": "2026-08-11",
+    "bestell_nr": "B-2026-0155",
+    "lieferant": {
+      "name": "Pergande",
+      "strasse": "Killerweg 331",
+      "plz": "32921",
+      "ort": "Sebnitz",
+      "land": "DE",
+      "ust_idnr": "DE205705929",
+      "iban": "DE11779979955271774490",
+      "bic": "LQCJDE32CDX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 25,
+        "einheit": "Pack",
+        "einzelpreis": "4.08",
+        "steuersatz": 19,
+        "netto": "102.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-08-29",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "102.00",
+        "steuer": "19.38"
+      }
+    ],
+    "netto": "102.00",
+    "steuer": "19.38",
+    "brutto": "121.38"
+  }
+}

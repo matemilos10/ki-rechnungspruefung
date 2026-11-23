@@ -1,0 +1,100 @@
+{
+  "fall_id": "T117",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0177",
+    "lieferanten_nr": "K-10037",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002377",
+    "rechnungsdatum": "2026-07-23",
+    "leistungsdatum": "2026-07-20",
+    "bestell_nr": "B-2026-0177",
+    "lieferant": {
+      "name": "Plath",
+      "strasse": "Carstenallee 947",
+      "plz": "61375",
+      "ort": "Lübeck",
+      "land": "DE",
+      "ust_idnr": "DE688007972",
+      "iban": "DE49068536153051522047",
+      "bic": "WEYWDE42AFB"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "548.85",
+        "steuersatz": 19,
+        "netto": "1097.70"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "1310.43",
+        "steuersatz": 19,
+        "netto": "7862.58"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "69.90",
+        "steuersatz": 19,
+        "netto": "349.50"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 20,
+        "einheit": "Stück",
+        "einzelpreis": "79.46",
+        "steuersatz": 19,
+        "netto": "1589.20"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-09-21",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "10898.98",
+        "steuer": "2070.81"
+      }
+    ],
+    "netto": "10898.98",
+    "steuer": "2070.81",
+    "brutto": "12969.79"
+  }
+}

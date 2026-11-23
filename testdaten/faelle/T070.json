@@ -1,0 +1,97 @@
+{
+  "fall_id": "T070",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "fehlender_wareneingang",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Rechnung über Bestellung ohne vollständigen Wareneingang"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0105",
+    "lieferanten_nr": "K-10022",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2421",
+    "rechnungsdatum": "2026-08-07",
+    "leistungsdatum": "2026-08-07",
+    "bestell_nr": "B-2026-0105",
+    "lieferant": {
+      "name": "Mühle",
+      "strasse": "Spießallee 370",
+      "plz": "17187",
+      "ort": "Werdau",
+      "land": "DE",
+      "ust_idnr": "DE762385746",
+      "iban": "DE54262174596158657809",
+      "bic": "CHUVDESOF1G"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "139.00",
+        "steuersatz": 7,
+        "netto": "139.00"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 8,
+        "einheit": "Stück",
+        "einzelpreis": "648.82",
+        "steuersatz": 19,
+        "netto": "5190.56"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 6,
+        "einheit": "Stück",
+        "einzelpreis": "1184.10",
+        "steuersatz": 19,
+        "netto": "7104.60"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-08-21",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "139.00",
+        "steuer": "9.73"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "12295.16",
+        "steuer": "2336.08"
+      }
+    ],
+    "netto": "12434.16",
+    "steuer": "2345.81",
+    "brutto": "14779.97"
+  }
+}

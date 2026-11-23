@@ -1,0 +1,77 @@
+{
+  "fall_id": "S10",
+  "testsatz": "B",
+  "titel": "Dublette gegen das ERP",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "dublette",
+      "abgleich_bestellung"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "bereits gebucht als ER-SZ-0104, Bestellung schon abgerechnet"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0114",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": "ER-SZ-0104"
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-1040",
+    "rechnungsdatum": "2026-08-11",
+    "leistungsdatum": "2026-08-09",
+    "bestell_nr": "B-SZ-0114",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "139.00",
+        "steuersatz": 19,
+        "netto": "695.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-09-10",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "695.00",
+        "steuer": "132.05"
+      }
+    ],
+    "netto": "695.00",
+    "steuer": "132.05",
+    "brutto": "827.05"
+  }
+}

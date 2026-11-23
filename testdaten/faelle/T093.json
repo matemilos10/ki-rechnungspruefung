@@ -1,0 +1,90 @@
+{
+  "fall_id": "T093",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0087",
+    "lieferanten_nr": "K-10018",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2561",
+    "rechnungsdatum": "2026-08-05",
+    "leistungsdatum": "2026-08-03",
+    "bestell_nr": "B-2026-0087",
+    "lieferant": {
+      "name": "Huhn Schacht GmbH & Co. KG",
+      "strasse": "Ekaterina-Warmer-Gasse 3341",
+      "plz": "28120",
+      "ort": "Meppen",
+      "land": "DE",
+      "ust_idnr": "DE861256174",
+      "iban": "DE53974034471349361832",
+      "bic": "IECBDEKTS2H"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 13,
+        "einheit": "Stück",
+        "einzelpreis": "60.51",
+        "steuersatz": 19,
+        "netto": "786.63"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 14,
+        "einheit": "Stück",
+        "einzelpreis": "20.84",
+        "steuersatz": 19,
+        "netto": "291.76"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 24,
+        "einheit": "Pack",
+        "einzelpreis": "6.79",
+        "steuersatz": 19,
+        "netto": "162.96"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-19",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "1241.35",
+        "steuer": "235.86"
+      }
+    ],
+    "netto": "1241.35",
+    "steuer": "235.86",
+    "brutto": "1477.21"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "fall_id": "T007",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0009",
+    "lieferanten_nr": "K-10003",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02308",
+    "rechnungsdatum": "2026-08-03",
+    "leistungsdatum": "2026-08-01",
+    "bestell_nr": "B-2026-0009",
+    "lieferant": {
+      "name": "Gumprich",
+      "strasse": "Wiekplatz 9",
+      "plz": "70154",
+      "ort": "Bayreuth",
+      "land": "DE",
+      "ust_idnr": "DE225755622",
+      "iban": "DE46391171822782489638",
+      "bic": "YXWGDETZX27"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 15,
+        "einheit": "Stück",
+        "einzelpreis": "205.69",
+        "steuersatz": 19,
+        "netto": "3085.35"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 8,
+        "einheit": "Stück",
+        "einzelpreis": "80.88",
+        "steuersatz": 19,
+        "netto": "647.04"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-17",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "3732.39",
+        "steuer": "709.15"
+      }
+    ],
+    "netto": "3732.39",
+    "steuer": "709.15",
+    "brutto": "4441.54"
+  }
+}

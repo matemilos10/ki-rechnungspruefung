@@ -1,0 +1,70 @@
+{
+  "fall_id": "T088",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0074",
+    "lieferanten_nr": "K-10016",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002345",
+    "rechnungsdatum": "2026-09-22",
+    "leistungsdatum": "2026-09-17",
+    "bestell_nr": "B-2026-0074",
+    "lieferant": {
+      "name": "Plath AG & Co. OHG",
+      "strasse": "Irmhild-Ladeck-Straße 1777",
+      "plz": "43634",
+      "ort": "Naila",
+      "land": "DE",
+      "ust_idnr": "DE847525299",
+      "iban": "DE91885685574443135182",
+      "bic": "GGXPDER7SGM"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 10,
+        "einheit": "Stück",
+        "einzelpreis": "18.64",
+        "steuersatz": 19,
+        "netto": "186.40"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-10-22",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "186.40",
+        "steuer": "35.42"
+      }
+    ],
+    "netto": "186.40",
+    "steuer": "35.42",
+    "brutto": "221.82"
+  }
+}

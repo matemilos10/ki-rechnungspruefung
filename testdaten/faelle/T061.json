@@ -1,0 +1,92 @@
+{
+  "fall_id": "T061",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "fehlende_pflichtangabe",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "formal_14"
+    ],
+    "beschreibung": "Pflichtangabe fehlt: ust_idnr"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0038",
+    "lieferanten_nr": "K-10008",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2538",
+    "rechnungsdatum": "2026-08-06",
+    "leistungsdatum": "2026-08-05",
+    "bestell_nr": "B-2026-0038",
+    "lieferant": {
+      "name": "Fischer",
+      "strasse": "Säuberlichstr. 162",
+      "plz": "50533",
+      "ort": "Jülich",
+      "land": "DE",
+      "ust_idnr": null,
+      "iban": "DE60869232260256342160",
+      "bic": "PHGODEWTOOB"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 45,
+        "einheit": "Pack",
+        "einzelpreis": "3.61",
+        "steuersatz": 19,
+        "netto": "162.45"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "718.93",
+        "steuersatz": 19,
+        "netto": "1437.86"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 41,
+        "einheit": "Pack",
+        "einzelpreis": "5.42",
+        "steuersatz": 19,
+        "netto": "222.22"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-08-20",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "1822.53",
+        "steuer": "346.28"
+      }
+    ],
+    "netto": "1822.53",
+    "steuer": "346.28",
+    "brutto": "2168.81"
+  }
+}

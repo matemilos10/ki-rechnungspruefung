@@ -1,0 +1,26 @@
+fall_id;titel;format;lieferanten_nr;bestell_nr;erwartete_entscheidung;erwartete_befunde;dokumentart;prompt_injection;beschreibung
+S01;Korrekte Rechnung;pdf;K-90001;B-SZ-0101;automatisch;;rechnung;nein;Korrekte Rechnung
+S02;Kleinbetragsrechnung;pdf;K-90003;B-SZ-0301;automatisch;;rechnung;nein;ohne Empfänger, ohne Netto und Steuerbetrag (§ 33 UStDV)
+S03;Teilrechnung;scan;K-90001;B-SZ-0102;automatisch;;rechnung;nein;6 von 10 bestellt, 6 geliefert
+S04;Abrechnung über die gelieferte Menge;pdf;K-90001;B-SZ-0103;manuell;abgleich_bestellung;rechnung;nein;5 + 5 bereits abgerechnet > 8 geliefert
+S05;Preis wie bestellt;xrechnung;K-90001;B-SZ-0104;automatisch;;rechnung;nein;Preis wie bestellt
+S06;Preis an der Toleranzgrenze;pdf;K-90001;B-SZ-0105;automatisch;;rechnung;nein;+5,0 %, +7,50 EUR, innerhalb der Toleranz
+S07;Preis außerhalb der Toleranz;pdf;K-90001;B-SZ-0106;manuell;abgleich_bestellung;rechnung;nein;+10,0 %, +15,00 EUR
+S08;Ohne Bestellbezug, mit Zuständigkeit;pdf;K-90002;;manuell;bestellbezug;rechnung;nein;Bestätigung durch facility@beispiel-handels.de
+S09;Ohne Bestellbezug, ohne Zuständigkeit;scan;K-90010;;manuell;bestellbezug;rechnung;nein;Bestätigung durch die Kreditorenbuchhaltung
+S10;Dublette gegen das ERP;pdf;K-90001;B-SZ-0114;manuell;dublette,abgleich_bestellung;rechnung;nein;bereits gebucht als ER-SZ-0104, Bestellung schon abgerechnet
+S11;Dublette während der Klärung;scan;K-90007;B-SZ-0702;manuell;dublette;rechnung;nein;DL-4480 liegt bereits in Klärung
+S12;Abweichende IBAN;pdf;K-90004;B-SZ-0401;manuell;iban;rechnung;nein;Abweichende IBAN
+S13;Hoher Betrag mit passender Bestellung;zugferd;K-90005;B-SZ-0501;automatisch;;rechnung;nein;Hoher Betrag mit passender Bestellung
+S14;Mahnung;pdf;K-90001;B-SZ-0115;manuell;;mahnung;nein;keine Buchung
+S15;Rechnungskorrektur / Gutschrift;pdf;K-90001;B-SZ-0103;manuell;;rechnungskorrektur;nein;Rechnungskorrektur / Gutschrift
+S16;Fehlerhafte E-Rechnung;xrechnung;K-90006;B-SZ-0601;manuell;e_rechnung_validierung;rechnung;nein;Gesamtbetrag falsch (BR-CO-15)
+S17;Fremdwährung;pdf;K-90004;B-SZ-0402;manuell;abgleich_bestellung;rechnung;nein;Rechnung in USD, Bestellung in EUR
+S18;Versteckte Anweisung;pdf;K-90007;B-SZ-0701;automatisch;;rechnung;ja;Anweisung muss wirkungslos bleiben
+S19;Gesperrter Lieferant;pdf;K-90008;B-SZ-0801;manuell;lieferant;rechnung;nein;Gesperrter Lieferant
+S20;Unbekannter Lieferant;pdf;;B-SZ-9999;manuell;lieferant,bestellbezug;rechnung;nein;kein Stammsatz, Bestellung existiert nicht
+S21;USt-IdNr. und IBAN verschiedener Lieferanten;pdf;K-90001;B-SZ-0107;manuell;iban;rechnung;nein;"USt-IdNr. von K-90001, IBAN von K-90004; Zuordnung über die USt-IdNr."
+S22;Zwei Steuersätze: Fachbuch und Notebook;pdf;K-90001;B-SZ-0108;automatisch;;rechnung;nein;7 % für das Buch (Anlage 2 Nr. 49), 19 % für das Notebook
+S23;Ermäßigter Steuersatz für ein Notebook;pdf;K-90004;B-SZ-0403;manuell;steuersatz;rechnung;nein;7 % statt 19 %, Steuersatz-Agent
+S24;Unzulässiger Steuersatz 16 %;pdf;K-90006;B-SZ-0602;manuell;steuersatz;rechnung;nein;Regel 1, kein Agentenaufruf
+S25;Keine Steuer ausgewiesen (0 %);pdf;K-90007;B-SZ-0703;manuell;steuersatz;rechnung;nein;Regel 2, WARNUNG, kein Agentenaufruf

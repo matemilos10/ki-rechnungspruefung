@@ -1,0 +1,85 @@
+{
+  "fall_id": "D09",
+  "testsatz": "D",
+  "titel": "Querformat ohne Tabelle, fehlerfrei",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnung",
+    "beschreibung": "Summen oben, Positionen als Fließtext",
+    "verfremdung": "quer"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1209",
+    "lieferanten_nr": "K-90006",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "HO-77302",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1209",
+    "lieferant": {
+      "name": "Elektro Hoffmann GmbH & Co. KG",
+      "strasse": "Industriestraße 17",
+      "plz": "90411",
+      "ort": "Nürnberg",
+      "land": "DE",
+      "ust_idnr": "DE402718368",
+      "iban": "DE72760260000889012733",
+      "bic": "GENODEF1N02"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "E-500",
+        "bezeichnung": "Industriestaubsauger 30 l",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "489.00",
+        "steuersatz": 19,
+        "netto": "489.00"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "E-200",
+        "bezeichnung": "LED-Panel 60x60",
+        "menge": 10,
+        "einheit": "Stück",
+        "einzelpreis": "34.50",
+        "steuersatz": 19,
+        "netto": "345.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "834.00",
+        "steuer": "158.46"
+      }
+    ],
+    "netto": "834.00",
+    "steuer": "158.46",
+    "brutto": "992.46"
+  }
+}

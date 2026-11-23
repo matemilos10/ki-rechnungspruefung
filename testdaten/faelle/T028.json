@@ -1,0 +1,92 @@
+{
+  "fall_id": "T028",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "fehlender_wareneingang",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Rechnung über Bestellung ohne vollständigen Wareneingang"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0092",
+    "lieferanten_nr": "K-10019",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02465",
+    "rechnungsdatum": "2026-08-02",
+    "leistungsdatum": "2026-07-31",
+    "bestell_nr": "B-2026-0092",
+    "lieferant": {
+      "name": "Stroh Jähn Stiftung & Co. KG",
+      "strasse": "Ottostr. 17-71",
+      "plz": "94013",
+      "ort": "Zschopau",
+      "land": "DE",
+      "ust_idnr": "DE962821179",
+      "iban": "DE32490278742967175655",
+      "bic": "VDFKDE05SZ9"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "259.44",
+        "steuersatz": 19,
+        "netto": "1816.08"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3002",
+        "bezeichnung": "Schreibtisch höhenverstellbar",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "865.24",
+        "steuersatz": 19,
+        "netto": "2595.72"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 37,
+        "einheit": "Pack",
+        "einzelpreis": "5.87",
+        "steuersatz": 19,
+        "netto": "217.19"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-09-01",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "4628.99",
+        "steuer": "879.51"
+      }
+    ],
+    "netto": "4628.99",
+    "steuer": "879.51",
+    "brutto": "5508.50"
+  }
+}

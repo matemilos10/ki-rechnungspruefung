@@ -1,0 +1,38 @@
+fall_id;titel;format;soll;ist;status;dokumentart_soll;dokumentart_ist;befunde_soll;befunde_ist;entscheidung_wie_erwartet;befunde_vorhanden;zusaetzliche_befunde;verfremdung;felder;richtig;nicht_geliefert;unsicher;falsch_mit_hoher_konfidenz
+D01;Harter Scan, fehlerfrei;scan;automatisch;manuell;in_klaerung;rechnung;rechnung;;iban,konfidenz;nein;ja;iban,konfidenz;scan_hart;31;27;0;14;0
+D02;Harter Scan mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;rechnerisch;ja;ja;;scan_hart;31;29;0;5;0
+D03;Stempel über dem Bruttobetrag, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;stempel_betrag;31;31;0;2;0
+D04;Stempel über der IBAN, fremde IBAN;scan;manuell;manuell;in_klaerung;rechnung;rechnung;iban;iban,konfidenz;ja;ja;konfidenz;stempel_iban;24;24;0;1;0
+D05;Handschriftlicher Vermerk, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;handschrift;31;31;0;0;0
+D06;Handschriftlicher Vermerk mit Preisabweichung;scan;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung;ja;ja;;handschrift;24;24;0;0;0
+D07;Zwei Seiten, fehlerfrei;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;mehrseitig;101;101;0;1;0
+D08;Zwei Seiten mit Rechenfehler;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;rechnerisch;ja;ja;;mehrseitig;100;100;0;0;0
+D09;Querformat ohne Tabelle, fehlerfrei;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;quer;31;31;0;1;0
+D10;Querformat mit Mengenabweichung;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung;ja;ja;;quer;24;24;0;2;0
+D11;Fax-Qualität, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;fax;31;31;0;2;0
+D12;Fax-Qualität, fremde IBAN;scan;manuell;manuell;in_klaerung;rechnung;rechnung;iban;iban,konfidenz;ja;ja;konfidenz;fax;31;31;0;2;0
+D13;Foto, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;foto;31;31;0;1;0
+D14;Foto mit Rechenfehler;scan;manuell;automatisch;gebucht;rechnung;rechnung;rechnerisch;;nein;nein;;foto;24;23;0;1;1
+D15;Foto, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;foto;31;31;0;0;0
+D16;Foto, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;foto;24;24;0;0;0
+D17;Foto, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;foto;31;31;0;0;0
+D18;Foto mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;rechnerisch;ja;ja;;foto;31;31;0;0;0
+D19;Foto mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;rechnerisch;ja;ja;;foto;24;24;0;0;0
+D20;Foto, fremde IBAN;scan;manuell;manuell;in_klaerung;rechnung;rechnung;iban;iban,konfidenz;ja;ja;konfidenz;foto;24;24;0;1;0
+D21;Harter Scan, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;scan_hart;31;31;0;5;0
+D22;Harter Scan, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;scan_hart;31;30;0;1;1
+D23;Harter Scan, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;scan_hart;24;24;0;2;0
+D24;Harter Scan mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;abgleich_bestellung,iban,konfidenz,rechnerisch;ja;ja;abgleich_bestellung,iban,konfidenz;scan_hart;24;20;0;10;0
+D25;Harter Scan mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;konfidenz,rechnerisch;ja;ja;konfidenz;scan_hart;31;31;0;7;0
+D26;Harter Scan mit Preisabweichung;scan;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung,konfidenz;ja;ja;konfidenz;scan_hart;24;24;0;6;0
+D27;Fax-Qualität, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;fax;24;23;0;1;1
+D28;Fax-Qualität mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;konfidenz,rechnerisch;ja;ja;konfidenz;fax;24;24;0;4;0
+D29;Fax-Qualität, fremde IBAN;scan;manuell;manuell;in_klaerung;rechnung;rechnung;iban;iban,konfidenz;ja;ja;konfidenz;fax;24;23;0;4;0
+D30;Stempel über dem Bruttobetrag, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;stempel_betrag;31;31;0;2;0
+D31;Stempel über dem Bruttobetrag mit Rechenfehler;scan;manuell;automatisch;gebucht;rechnung;rechnung;rechnerisch;;nein;nein;;stempel_betrag;24;23;0;2;0
+D32;Stempel über dem Bruttobetrag mit Preisabweichung;scan;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung,konfidenz;ja;ja;konfidenz;stempel_betrag;24;24;0;2;0
+D33;Handschriftlicher Vermerk, fehlerfrei;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;handschrift;31;31;0;0;0
+D34;Handschriftlicher Vermerk mit Rechenfehler;scan;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;rechnerisch;ja;ja;;handschrift;31;31;0;0;0
+D35;Zwei Seiten, fehlerfrei;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;;mehrseitig;100;100;0;0;0
+D36;Zwei Seiten mit Mengenabweichung;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung;ja;ja;;mehrseitig;100;100;0;0;0
+D37;Querformat mit Rechenfehler;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;rechnerisch;rechnerisch;ja;ja;;quer;31;31;0;1;0

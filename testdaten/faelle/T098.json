@@ -1,0 +1,72 @@
+{
+  "fall_id": "T098",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "mengenabweichung",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Position 1: Menge 8 statt 7 berechnet"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0113",
+    "lieferanten_nr": "K-10024",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02864",
+    "rechnungsdatum": "2026-07-24",
+    "leistungsdatum": "2026-07-22",
+    "bestell_nr": "B-2026-0113",
+    "lieferant": {
+      "name": "Kaul Schaaf GmbH",
+      "strasse": "Meyerallee 4/7",
+      "plz": "13695",
+      "ort": "Viechtach",
+      "land": "DE",
+      "ust_idnr": "DE616425944",
+      "iban": "DE31406409097439533942",
+      "bic": "UDUUDECT2CX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 8,
+        "einheit": "Stück",
+        "einzelpreis": "387.40",
+        "steuersatz": 19,
+        "netto": "3099.20"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-09-22",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "3099.20",
+        "steuer": "588.85"
+      }
+    ],
+    "netto": "3099.20",
+    "steuer": "588.85",
+    "brutto": "3688.05"
+  }
+}

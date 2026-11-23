@@ -1,0 +1,120 @@
+name: ba-rechnungspruefung
+
+# Alle Images sind über ihre Prüfsumme (sha256) auf den Stand vom 09.11.2026
+# festgelegt, damit der Prototyp reproduzierbar bleibt. Die Version steht
+# jeweils im Kommentar.
+
+services:
+  postgres:
+    # PostgreSQL 17.11 mit der Erweiterung pgvector 0.8.7 (Wissensbasen der Agenten)
+    image: pgvector/pgvector:pg17@sha256:7d0a41464797aeb9862dfdc0bbf1526b82cfd324cdd8036df19e3545f4a9ccb8
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ba
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: rechnungspruefung
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ba -d rechnungspruefung"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  seaweedfs:
+    # SeaweedFS 4.50
+    image: chrislusf/seaweedfs:latest@sha256:c2658820e763294a9e9de7b36c81e59b879e3459148351aee4e31a126ca64860
+    restart: unless-stopped
+    command: server -dir=/data -s3 -s3.config=/etc/seaweedfs/s3.json
+    ports:
+      - "127.0.0.1:8333:8333"
+    volumes:
+      - seaweedfs_data:/data
+      - ./config/seaweedfs/s3.json:/etc/seaweedfs/s3.json:ro
+
+  kosit:
+    build: ./docker/kosit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8081:8080"
+
+  # REST-Schnittstelle auf die ERP-Nachbildung (Schema erp), wie eine ERP-API
+  postgrest:
+    image: postgrest/postgrest:v12.2.3@sha256:729bf65c733b73f5b52777f0e4b853f22ed73aa67a22d38269d289779b0a8401
+    restart: unless-stopped
+    environment:
+      PGRST_DB_URI: postgres://postgrest:${DB_PW_POSTGREST}@postgres:5432/rechnungspruefung
+      PGRST_DB_SCHEMAS: erp
+      PGRST_DB_ANON_ROLE: erp_api
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # Lokales Embedding-Modell für die Wissensbasen (keine API-Kosten)
+  ollama:
+    # Ollama 0.40.15
+    image: ollama/ollama:latest@sha256:0e59999e0e8f9fd4e704bd788a89b7e4cad399367fb1365f8c102ac662288761
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+  # Rechnungspostfach für die Tests (SMTP 3025, IMAP 3143), Mails nur im Arbeitsspeicher
+  greenmail:
+    # GreenMail 2.1.15
+    image: greenmail/standalone:latest@sha256:309ba544ea482e5d4265d09921cdab07c8dad2cc4481d715c9b8ff5d3f0a149f
+    restart: unless-stopped
+    environment:
+      GREENMAIL_OPTS: >-
+        -Dgreenmail.setup.test.smtp -Dgreenmail.setup.test.imap
+        -Dgreenmail.hostname=0.0.0.0 -Dgreenmail.auth.disabled
+        -Dgreenmail.users=rechnungen:test@beispiel-handels.de
+    ports:
+      - "127.0.0.1:3025:3025"
+      - "127.0.0.1:3143:3143"
+
+  # Fängt alle ausgehenden Mails ab (Klärfall-Mails, Ablehnungen), Weboberfläche auf 8025
+  mailpit:
+    # Mailpit 1.33.1
+    image: axllent/mailpit:latest@sha256:aef2aacc11f075ec0fb6874275ee4a421e688e11a96ebb296134d1735c7761ce
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+      - "127.0.0.1:1025:1025"
+    environment:
+      # Mails dauerhaft speichern, damit sie einen Neustart überstehen (Nachweise für die Evaluation)
+      MP_DATABASE: /data/mailpit.db
+    volumes:
+      - mailpit_data:/data
+
+  n8n:
+    # n8n 2.46.6
+    image: docker.n8n.io/n8nio/n8n:latest@sha256:8602f5dfacbe2c931eeafd010de0e68182310e9f309921e780ab69182e92b3ae
+    restart: unless-stopped
+    environment:
+      GENERIC_TIMEZONE: Europe/Berlin
+      TZ: Europe/Berlin
+      N8N_SECURE_COOKIE: "false"
+      # Code-Knoten dürfen Hash berechnen (crypto) und eingebettetes XML entpacken (zlib)
+      NODE_FUNCTION_ALLOW_BUILTIN: "crypto,zlib"
+    ports:
+      - "127.0.0.1:5678:5678"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+
+volumes:
+  mailpit_data:
+  postgres_data:
+  seaweedfs_data:
+  n8n_data:
+  ollama_data:

@@ -1,0 +1,87 @@
+{
+  "fall_id": "T021",
+  "gruppe": "e-rechnung",
+  "format": "xrechnung",
+  "fehlertyp": "fehlende_pflichtangabe",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "formal_14"
+    ],
+    "beschreibung": "Pflichtangabe fehlt: leistungsdatum"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0136",
+    "lieferanten_nr": "K-10028",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "R202602563",
+    "rechnungsdatum": "2026-07-29",
+    "leistungsdatum": null,
+    "bestell_nr": "B-2026-0136",
+    "lieferant": {
+      "name": "Weinhage AG",
+      "strasse": "Wulffring 97",
+      "plz": "90847",
+      "ort": "Beilngries",
+      "land": "DE",
+      "ust_idnr": "DE453514794",
+      "iban": "DE66766177115921249985",
+      "bic": "MTQJDE361GH"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "132.73",
+        "steuersatz": 7,
+        "netto": "265.46"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "27.98",
+        "steuersatz": 19,
+        "netto": "83.94"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-08-12",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "265.46",
+        "steuer": "18.58"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "83.94",
+        "steuer": "15.95"
+      }
+    ],
+    "netto": "349.40",
+    "steuer": "34.53",
+    "brutto": "383.93"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "fall_id": "T012",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "fehlende_pflichtangabe",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "formal_14"
+    ],
+    "beschreibung": "Pflichtangabe fehlt: leistungsdatum"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0176",
+    "lieferanten_nr": "K-10037",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002374",
+    "rechnungsdatum": "2026-09-04",
+    "leistungsdatum": null,
+    "bestell_nr": "B-2026-0176",
+    "lieferant": {
+      "name": "Plath",
+      "strasse": "Carstenallee 947",
+      "plz": "61375",
+      "ort": "Lübeck",
+      "land": "DE",
+      "ust_idnr": "DE688007972",
+      "iban": "DE49068536153051522047",
+      "bic": "WEYWDE42AFB"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 4,
+        "einheit": "Stück",
+        "einzelpreis": "345.60",
+        "steuersatz": 19,
+        "netto": "1382.40"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 23,
+        "einheit": "Pack",
+        "einzelpreis": "4.84",
+        "steuersatz": 19,
+        "netto": "111.32"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 17,
+        "einheit": "Stück",
+        "einzelpreis": "72.49",
+        "steuersatz": 19,
+        "netto": "1232.33"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 44,
+        "einheit": "Pack",
+        "einzelpreis": "5.44",
+        "steuersatz": 19,
+        "netto": "239.36"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-11-03",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "2965.41",
+        "steuer": "563.43"
+      }
+    ],
+    "netto": "2965.41",
+    "steuer": "563.43",
+    "brutto": "3528.84"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "fall_id": "D16",
+  "testsatz": "D",
+  "titel": "Foto, fehlerfrei",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnung",
+    "beschreibung": "schräg fotografiert",
+    "verfremdung": "foto"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1216",
+    "lieferanten_nr": "K-90005",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "LN-2026-0703",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1216",
+    "lieferant": {
+      "name": "Laborbedarf Neumann GmbH",
+      "strasse": "Am Wissenschaftspark 3",
+      "plz": "44227",
+      "ort": "Dortmund",
+      "land": "DE",
+      "ust_idnr": "DE138590471",
+      "iban": "DE94300209001593577530",
+      "bic": "DUSSDEDDXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "L-900",
+        "bezeichnung": "Laborzentrifuge, Tischgerät",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "3980.00",
+        "steuersatz": 19,
+        "netto": "3980.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 3,
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "3980.00",
+        "steuer": "756.20"
+      }
+    ],
+    "netto": "3980.00",
+    "steuer": "756.20",
+    "brutto": "4736.20"
+  }
+}

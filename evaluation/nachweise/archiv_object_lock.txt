@@ -1,0 +1,10 @@
+Nachweis Object Lock, Bucket rechnungsarchiv, 09.11.2026 17:21
+
+originale/378488be1593bf196b14752ec336a583b9b2b36823e449aae930e8be49305711/T010.xml
+  Version 6719933864d56001aba3426a39fe30f7, 6249 Bytes, Sperre COMPLIANCE bis 31.12.2034 23:59 UTC
+originale/3c6320a7fe99d22f182d7db5c41100faeec3e976597da35fe45610d1a6fe1f9d/T001.pdf
+  Version 67199338574374c347e12a049a4a030f, 7325 Bytes, Sperre COMPLIANCE bis 31.12.2034 23:59 UTC
+
+Versuche an originale/378488be1593bf196b14752ec336a583b9b2b36823e449aae930e8be49305711/T010.xml:
+  Löschen der gesperrten Version: abgelehnt (AccessDenied)
+  Verkürzen der Sperrfrist: abgelehnt (AccessDenied)

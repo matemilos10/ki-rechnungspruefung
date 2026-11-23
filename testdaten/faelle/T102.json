@@ -1,0 +1,70 @@
+{
+  "fall_id": "T102",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0004",
+    "lieferanten_nr": "K-10001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002312",
+    "rechnungsdatum": "2026-08-25",
+    "leistungsdatum": "2026-08-25",
+    "bestell_nr": "B-2026-0004",
+    "lieferant": {
+      "name": "Dowerg",
+      "strasse": "Henschelplatz 218",
+      "plz": "00133",
+      "ort": "Regen",
+      "land": "DE",
+      "ust_idnr": "DE469138104",
+      "iban": "DE80618495931034131647",
+      "bic": "ULFLDEWNREK"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 84,
+        "einheit": "Pack",
+        "einzelpreis": "4.69",
+        "steuersatz": 19,
+        "netto": "393.96"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-09-08",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "393.96",
+        "steuer": "74.85"
+      }
+    ],
+    "netto": "393.96",
+    "steuer": "74.85",
+    "brutto": "468.81"
+  }
+}

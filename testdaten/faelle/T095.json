@@ -1,0 +1,90 @@
+{
+  "fall_id": "T095",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0076",
+    "lieferanten_nr": "K-10016",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002346",
+    "rechnungsdatum": "2026-07-31",
+    "leistungsdatum": "2026-07-31",
+    "bestell_nr": "B-2026-0076",
+    "lieferant": {
+      "name": "Plath AG & Co. OHG",
+      "strasse": "Irmhild-Ladeck-Straße 1777",
+      "plz": "43634",
+      "ort": "Naila",
+      "land": "DE",
+      "ust_idnr": "DE847525299",
+      "iban": "DE91885685574443135182",
+      "bic": "GGXPDER7SGM"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 10,
+        "einheit": "Stück",
+        "einzelpreis": "200.39",
+        "steuersatz": 19,
+        "netto": "2003.90"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 11,
+        "einheit": "Stück",
+        "einzelpreis": "100.61",
+        "steuersatz": 19,
+        "netto": "1106.71"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 17,
+        "einheit": "Stück",
+        "einzelpreis": "31.36",
+        "steuersatz": 19,
+        "netto": "533.12"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-08-30",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "3643.73",
+        "steuer": "692.31"
+      }
+    ],
+    "netto": "3643.73",
+    "steuer": "692.31",
+    "brutto": "4336.04"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "fall_id": "T062",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0077",
+    "lieferanten_nr": "K-10016",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002344",
+    "rechnungsdatum": "2026-09-20",
+    "leistungsdatum": "2026-09-17",
+    "bestell_nr": "B-2026-0077",
+    "lieferant": {
+      "name": "Plath AG & Co. OHG",
+      "strasse": "Irmhild-Ladeck-Straße 1777",
+      "plz": "43634",
+      "ort": "Naila",
+      "land": "DE",
+      "ust_idnr": "DE847525299",
+      "iban": "DE91885685574443135182",
+      "bic": "GGXPDER7SGM"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "104.42",
+        "steuersatz": 19,
+        "netto": "730.94"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-10-20",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "730.94",
+        "steuer": "138.88"
+      }
+    ],
+    "netto": "730.94",
+    "steuer": "138.88",
+    "brutto": "869.82"
+  }
+}

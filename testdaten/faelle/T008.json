@@ -1,0 +1,95 @@
+{
+  "fall_id": "T008",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0035",
+    "lieferanten_nr": "K-10008",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-2537",
+    "rechnungsdatum": "2026-07-31",
+    "leistungsdatum": "2026-07-26",
+    "bestell_nr": "B-2026-0035",
+    "lieferant": {
+      "name": "Fischer",
+      "strasse": "Säuberlichstr. 162",
+      "plz": "50533",
+      "ort": "Jülich",
+      "land": "DE",
+      "ust_idnr": "DE561649551",
+      "iban": "DE60869232260256342160",
+      "bic": "PHGODEWTOOB"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "1181.57",
+        "steuersatz": 19,
+        "netto": "5907.85"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 18,
+        "einheit": "Stück",
+        "einzelpreis": "50.47",
+        "steuersatz": 19,
+        "netto": "908.46"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "218.40",
+        "steuersatz": 7,
+        "netto": "436.80"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "2.00",
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-08-14",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "436.80",
+        "steuer": "30.58"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "6816.31",
+        "steuer": "1295.10"
+      }
+    ],
+    "netto": "7253.11",
+    "steuer": "1325.68",
+    "brutto": "8578.79"
+  }
+}

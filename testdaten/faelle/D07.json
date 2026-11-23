@@ -1,0 +1,190 @@
+{
+  "fall_id": "D07",
+  "testsatz": "D",
+  "titel": "Zwei Seiten, fehlerfrei",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnung",
+    "beschreibung": "12 Positionen, Summe auf Seite 2",
+    "verfremdung": "mehrseitig"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1207",
+    "lieferanten_nr": "K-90001",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE-2026-1203",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1207",
+    "lieferant": {
+      "name": "Musterbedarf Schmitz GmbH",
+      "strasse": "Hansaring 12",
+      "plz": "50670",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE315286408",
+      "iban": "DE89370400440532013000",
+      "bic": "COBADEFFXXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1001",
+        "bezeichnung": "Kopierpapier A4, 500 Blatt",
+        "menge": 2,
+        "einheit": "Pack",
+        "einzelpreis": "4.80",
+        "steuersatz": 19,
+        "netto": "9.60"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "69.90",
+        "steuersatz": 19,
+        "netto": "139.80"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-1004",
+        "bezeichnung": "Ordner breit, blau",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "2.90",
+        "steuersatz": 19,
+        "netto": "5.80"
+      },
+      {
+        "pos_nr": 4,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "219.00",
+        "steuersatz": 19,
+        "netto": "438.00"
+      },
+      {
+        "pos_nr": 5,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "149.00",
+        "steuersatz": 19,
+        "netto": "298.00"
+      },
+      {
+        "pos_nr": 6,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "49.90",
+        "steuersatz": 19,
+        "netto": "99.80"
+      },
+      {
+        "pos_nr": 7,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "289.00",
+        "steuersatz": 19,
+        "netto": "578.00"
+      },
+      {
+        "pos_nr": 8,
+        "artikel_nr": "A-5001",
+        "bezeichnung": "Fachbuch Umsatzsteuerrecht 2026",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "59.00",
+        "steuersatz": 7,
+        "netto": "118.00"
+      },
+      {
+        "pos_nr": 9,
+        "artikel_nr": "E-200",
+        "bezeichnung": "LED-Panel 60x60",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "34.50",
+        "steuersatz": 19,
+        "netto": "69.00"
+      },
+      {
+        "pos_nr": 10,
+        "artikel_nr": "E-310",
+        "bezeichnung": "Verlängerungskabel 5 m",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "12.90",
+        "steuersatz": 19,
+        "netto": "25.80"
+      },
+      {
+        "pos_nr": 11,
+        "artikel_nr": "D-30",
+        "bezeichnung": "Roll-up 85x200",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "189.00",
+        "steuersatz": 19,
+        "netto": "378.00"
+      },
+      {
+        "pos_nr": 12,
+        "artikel_nr": "D-10",
+        "bezeichnung": "Visitenkarten, 250 Stück",
+        "menge": 2,
+        "einheit": "Pack",
+        "einzelpreis": "24.00",
+        "steuersatz": 19,
+        "netto": "48.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": 2,
+      "skonto_tage": 10
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "2089.80",
+        "steuer": "397.06"
+      },
+      {
+        "steuersatz": 7,
+        "netto": "118.00",
+        "steuer": "8.26"
+      }
+    ],
+    "netto": "2207.80",
+    "steuer": "405.32",
+    "brutto": "2613.12"
+  }
+}

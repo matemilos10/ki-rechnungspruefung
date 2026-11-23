@@ -1,0 +1,4 @@
+/* Workflow 2, Formularseiten: Options -> Custom Form Styling.
+   Ans Ende des vorhandenen CSS anfügen. Etwas breitere Karte, fetter Titel. */
+.container { width: min(820px, 96vw); }
+.form-header h1 { font-weight: 700; }

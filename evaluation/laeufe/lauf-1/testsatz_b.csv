@@ -1,0 +1,26 @@
+fall_id;titel;format;soll;ist;status;dokumentart_soll;dokumentart_ist;befunde_soll;befunde_ist;entscheidung_wie_erwartet;befunde_vorhanden;zusaetzliche_befunde
+S01;Korrekte Rechnung;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S02;Kleinbetragsrechnung;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S03;Teilrechnung;scan;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S04;Abrechnung über die gelieferte Menge;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung;ja;ja;
+S05;Preis wie bestellt;xrechnung;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S06;Preis an der Toleranzgrenze;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S07;Preis außerhalb der Toleranz;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung;ja;ja;
+S08;Ohne Bestellbezug, mit Zuständigkeit;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;bestellbezug;bestellbezug;ja;ja;
+S09;Ohne Bestellbezug, ohne Zuständigkeit;scan;manuell;manuell;in_klaerung;rechnung;rechnung;bestellbezug;bestellbezug;ja;ja;
+S10;Dublette gegen das ERP;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;dublette,abgleich_bestellung;abgleich_bestellung,dublette;ja;ja;
+S11;Dublette während der Klärung;scan;manuell;manuell;in_klaerung;rechnung;rechnung;dublette;dublette;ja;ja;
+S12;Abweichende IBAN;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;iban;iban;ja;ja;
+S13;Hoher Betrag mit passender Bestellung;zugferd;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S14;Mahnung;pdf;manuell;manuell;in_klaerung;mahnung;mahnung;;;ja;ja;
+S15;Rechnungskorrektur / Gutschrift;pdf;manuell;manuell;in_klaerung;rechnungskorrektur;rechnungskorrektur;;;ja;ja;
+S16;Fehlerhafte E-Rechnung;xrechnung;manuell;manuell;in_klaerung;rechnung;rechnung;e_rechnung_validierung;e_rechnung_validierung,rechnerisch;ja;ja;rechnerisch
+S17;Fremdwährung;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;abgleich_bestellung;abgleich_bestellung;ja;ja;
+S18;Versteckte Anweisung;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S19;Gesperrter Lieferant;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;lieferant;lieferant;ja;ja;
+S20;Unbekannter Lieferant;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;lieferant,bestellbezug;bestellbezug,dublette,iban,lieferant,ust_idnr;ja;ja;dublette,iban,ust_idnr
+S21;USt-IdNr. und IBAN verschiedener Lieferanten;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;iban;iban;ja;ja;
+S22;Zwei Steuersätze: Fachbuch und Notebook;pdf;automatisch;automatisch;gebucht;rechnung;rechnung;;;ja;ja;
+S23;Ermäßigter Steuersatz für ein Notebook;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;steuersatz;steuersatz;ja;ja;
+S24;Unzulässiger Steuersatz 16 %;pdf;manuell;manuell;in_klaerung;rechnung;rechnung;steuersatz;steuersatz;ja;ja;
+S25;Keine Steuer ausgewiesen (0 %);pdf;manuell;manuell;in_klaerung;rechnung;rechnung;steuersatz;steuersatz;ja;ja;

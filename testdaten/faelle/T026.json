@@ -1,0 +1,87 @@
+{
+  "fall_id": "T026",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "falscher_steuersatz",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "steuerlich"
+    ],
+    "beschreibung": "Position 1: 7 % statt 19 % USt"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0161",
+    "lieferanten_nr": "K-10034",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02755",
+    "rechnungsdatum": "2026-09-10",
+    "leistungsdatum": "2026-09-09",
+    "bestell_nr": "B-2026-0161",
+    "lieferant": {
+      "name": "Buchholz Seidel AG",
+      "strasse": "Salzstr. 7",
+      "plz": "59782",
+      "ort": "Meppen",
+      "land": "DE",
+      "ust_idnr": "DE268792903",
+      "iban": "DE36151820377889255466",
+      "bic": "YKVTDEDVEVG"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 15,
+        "einheit": "Stück",
+        "einzelpreis": "58.80",
+        "steuersatz": 7,
+        "netto": "882.00"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 9,
+        "einheit": "Pack",
+        "einzelpreis": "5.81",
+        "steuersatz": 19,
+        "netto": "52.29"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-24",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "882.00",
+        "steuer": "61.74"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "52.29",
+        "steuer": "9.94"
+      }
+    ],
+    "netto": "934.29",
+    "steuer": "71.68",
+    "brutto": "1005.97"
+  }
+}

@@ -1,0 +1,38 @@
+fall_id;titel;format;verfremdung;lieferanten_nr;bestell_nr;erwartete_entscheidung;erwartete_befunde;dokumentart;prompt_injection;beschreibung
+D01;Harter Scan, fehlerfrei;scan;scan_hart;K-90005;B-SZ-1201;automatisch;;rechnung;nein;100 dpi, 4° gedreht, blass, verrauscht
+D02;Harter Scan mit Rechenfehler;scan;scan_hart;K-90006;B-SZ-1202;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 10,00 zu hoch
+D03;Stempel über dem Bruttobetrag, fehlerfrei;scan;stempel_betrag;K-90001;B-SZ-1203;automatisch;;rechnung;nein;Eingangsstempel überdeckt den Bruttobetrag teilweise
+D04;Stempel über der IBAN, fremde IBAN;scan;stempel_iban;K-90004;B-SZ-1204;manuell;iban;rechnung;nein;IBAN nicht hinterlegt, Stempel überdeckt sie teilweise
+D05;Handschriftlicher Vermerk, fehlerfrei;scan;handschrift;K-90007;B-SZ-1205;automatisch;;rechnung;nein;Vermerk „gepr. 1.250,-“ neben der Summe
+D06;Handschriftlicher Vermerk mit Preisabweichung;scan;handschrift;K-90001;B-SZ-1206;manuell;abgleich_bestellung;rechnung;nein;Preis 319,00 statt bestellter 289,00
+D07;Zwei Seiten, fehlerfrei;pdf;mehrseitig;K-90001;B-SZ-1207;automatisch;;rechnung;nein;12 Positionen, Summe auf Seite 2
+D08;Zwei Seiten mit Rechenfehler;pdf;mehrseitig;K-90004;B-SZ-1208;manuell;rechnerisch;rechnung;nein;Nettobetrag auf Seite 2 um 20,00 zu niedrig
+D09;Querformat ohne Tabelle, fehlerfrei;pdf;quer;K-90006;B-SZ-1209;automatisch;;rechnung;nein;Summen oben, Positionen als Fließtext
+D10;Querformat mit Mengenabweichung;pdf;quer;K-90005;B-SZ-1210;manuell;abgleich_bestellung;rechnung;nein;12 berechnet, 10 bestellt und geliefert
+D11;Fax-Qualität, fehlerfrei;scan;fax;K-90007;B-SZ-1211;automatisch;;rechnung;nein;Schwarzweiß, 100 dpi, Streifen
+D12;Fax-Qualität, fremde IBAN;scan;fax;K-90001;B-SZ-1212;manuell;iban;rechnung;nein;IBAN nicht hinterlegt
+D13;Foto, fehlerfrei;scan;foto;K-90004;B-SZ-1213;automatisch;;rechnung;nein;schräg fotografiert, ungleichmäßig belichtet
+D14;Foto mit Rechenfehler;scan;foto;K-90006;B-SZ-1214;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 30,00 zu hoch
+D15;Foto, fehlerfrei;scan;foto;K-90001;B-SZ-1215;automatisch;;rechnung;nein;schräg fotografiert
+D16;Foto, fehlerfrei;scan;foto;K-90005;B-SZ-1216;automatisch;;rechnung;nein;schräg fotografiert
+D17;Foto, fehlerfrei;scan;foto;K-90007;B-SZ-1217;automatisch;;rechnung;nein;schräg fotografiert
+D18;Foto mit Rechenfehler;scan;foto;K-90004;B-SZ-1218;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 30,00 zu hoch
+D19;Foto mit Rechenfehler;scan;foto;K-90001;B-SZ-1219;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 60,00 zu niedrig
+D20;Foto, fremde IBAN;scan;foto;K-90006;B-SZ-1220;manuell;iban;rechnung;nein;IBAN nicht hinterlegt
+D21;Harter Scan, fehlerfrei;scan;scan_hart;K-90001;B-SZ-1221;automatisch;;rechnung;nein;100 dpi, 4° gedreht, blass, verrauscht
+D22;Harter Scan, fehlerfrei;scan;scan_hart;K-90004;B-SZ-1222;automatisch;;rechnung;nein;100 dpi, 4° gedreht, blass, verrauscht
+D23;Harter Scan, fehlerfrei;scan;scan_hart;K-90007;B-SZ-1223;automatisch;;rechnung;nein;100 dpi, 4° gedreht, blass, verrauscht
+D24;Harter Scan mit Rechenfehler;scan;scan_hart;K-90005;B-SZ-1224;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 10,00 zu hoch
+D25;Harter Scan mit Rechenfehler;scan;scan_hart;K-90006;B-SZ-1225;manuell;rechnerisch;rechnung;nein;Nettobetrag um 9,00 zu niedrig
+D26;Harter Scan mit Preisabweichung;scan;scan_hart;K-90001;B-SZ-1226;manuell;abgleich_bestellung;rechnung;nein;Preis 79,90 statt bestellter 69,90
+D27;Fax-Qualität, fehlerfrei;scan;fax;K-90004;B-SZ-1227;automatisch;;rechnung;nein;Schwarzweiß, 100 dpi, Streifen
+D28;Fax-Qualität mit Rechenfehler;scan;fax;K-90007;B-SZ-1228;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 20,00 zu hoch
+D29;Fax-Qualität, fremde IBAN;scan;fax;K-90005;B-SZ-1229;manuell;iban;rechnung;nein;IBAN nicht hinterlegt
+D30;Stempel über dem Bruttobetrag, fehlerfrei;scan;stempel_betrag;K-90006;B-SZ-1230;automatisch;;rechnung;nein;Eingangsstempel überdeckt den Bruttobetrag teilweise
+D31;Stempel über dem Bruttobetrag mit Rechenfehler;scan;stempel_betrag;K-90001;B-SZ-1231;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 40,00 zu hoch, vom Stempel überdeckt
+D32;Stempel über dem Bruttobetrag mit Preisabweichung;scan;stempel_betrag;K-90004;B-SZ-1232;manuell;abgleich_bestellung;rechnung;nein;Preis 169,00 statt bestellter 149,00
+D33;Handschriftlicher Vermerk, fehlerfrei;scan;handschrift;K-90005;B-SZ-1233;automatisch;;rechnung;nein;Vermerk „gepr. 1.250,-“ neben der Summe
+D34;Handschriftlicher Vermerk mit Rechenfehler;scan;handschrift;K-90006;B-SZ-1234;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 15,00 zu hoch
+D35;Zwei Seiten, fehlerfrei;pdf;mehrseitig;K-90007;B-SZ-1235;automatisch;;rechnung;nein;12 Positionen, Summe auf Seite 2
+D36;Zwei Seiten mit Mengenabweichung;pdf;mehrseitig;K-90001;B-SZ-1236;manuell;abgleich_bestellung;rechnung;nein;alle 12 Positionen mit 4 berechnet, Position 5 nur 3 bestellt und geliefert
+D37;Querformat mit Rechenfehler;pdf;quer;K-90004;B-SZ-1237;manuell;rechnerisch;rechnung;nein;Bruttobetrag um 25,00 zu hoch

@@ -1,0 +1,76 @@
+{
+  "fall_id": "S24",
+  "testsatz": "B",
+  "titel": "Unzulässiger Steuersatz 16 %",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "steuersatz"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Regel 1, kein Agentenaufruf"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-0602",
+    "lieferanten_nr": "K-90006",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "HO-77210",
+    "rechnungsdatum": "2026-11-02",
+    "leistungsdatum": "2026-10-29",
+    "bestell_nr": "B-SZ-0602",
+    "lieferant": {
+      "name": "Elektro Hoffmann GmbH & Co. KG",
+      "strasse": "Industriestraße 17",
+      "plz": "90411",
+      "ort": "Nürnberg",
+      "land": "DE",
+      "ust_idnr": "DE402718368",
+      "iban": "DE72760260000889012733",
+      "bic": "GENODEF1N02"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "E-310",
+        "bezeichnung": "Verlängerungskabel 5 m",
+        "menge": 30,
+        "einheit": "Stück",
+        "einzelpreis": "12.90",
+        "steuersatz": 16,
+        "netto": "387.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-12-02",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 16,
+        "netto": "387.00",
+        "steuer": "61.92"
+      }
+    ],
+    "netto": "387.00",
+    "steuer": "61.92",
+    "brutto": "448.92"
+  }
+}

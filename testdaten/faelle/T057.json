@@ -1,0 +1,72 @@
+{
+  "fall_id": "T057",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "dublette",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "gesperrt",
+    "verletzte_pruefungen": [
+      "dublette"
+    ],
+    "beschreibung": "Bereits gebuchte Rechnung mit leicht veränderter Rechnungsnummer"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0064",
+    "lieferanten_nr": "K-10014",
+    "gebuchte_rechnung": "ER-2026-00017"
+  },
+  "rechnung": {
+    "rechnungsnummer": "RE20260723",
+    "rechnungsdatum": "2026-09-13",
+    "leistungsdatum": "2026-09-09",
+    "bestell_nr": "B-2026-0064",
+    "lieferant": {
+      "name": "Seip AG",
+      "strasse": "Ulla-Hentschel-Platz 9",
+      "plz": "32719",
+      "ort": "Mühldorf am Inn",
+      "land": "DE",
+      "ust_idnr": "DE458331564",
+      "iban": "DE27452991241904966319",
+      "bic": "WUHDDETHCW8"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-5001",
+        "bezeichnung": "Fachbuch Umsatzsteuerrecht",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "71.09",
+        "steuersatz": 7,
+        "netto": "142.18"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-09-27",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "142.18",
+        "steuer": "9.95"
+      }
+    ],
+    "netto": "142.18",
+    "steuer": "9.95",
+    "brutto": "152.13"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "fall_id": "D22",
+  "testsatz": "D",
+  "titel": "Harter Scan, fehlerfrei",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "dokumentart": "rechnung",
+    "beschreibung": "100 dpi, 4° gedreht, blass, verrauscht",
+    "verfremdung": "scan_hart"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-SZ-1222",
+    "lieferanten_nr": "K-90004",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "WB-26-3505",
+    "rechnungsdatum": "2026-11-05",
+    "leistungsdatum": "2026-11-03",
+    "bestell_nr": "B-SZ-1222",
+    "lieferant": {
+      "name": "Technikhandel Weber GmbH",
+      "strasse": "Leopoldstraße 51",
+      "plz": "80802",
+      "ort": "München",
+      "land": "DE",
+      "ust_idnr": "DE273059180",
+      "iban": "DE32600501017402891555",
+      "bic": "SOLADEST600"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2002",
+        "bezeichnung": "Monitor 27 Zoll",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "219.00",
+        "steuersatz": 19,
+        "netto": "438.00"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2003",
+        "bezeichnung": "USB-C-Dockingstation",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "149.00",
+        "steuersatz": 19,
+        "netto": "298.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-12-05",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "736.00",
+        "steuer": "139.84"
+      }
+    ],
+    "netto": "736.00",
+    "steuer": "139.84",
+    "brutto": "875.84"
+  }
+}

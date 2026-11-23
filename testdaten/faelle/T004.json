@@ -1,0 +1,72 @@
+{
+  "fall_id": "T004",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "ungueltige_ust_idnr",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "steuerlich"
+    ],
+    "beschreibung": "USt-IdNr. mit falscher Prüfziffer (DE663069973 statt DE663069972)"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0021",
+    "lieferanten_nr": "K-10005",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2038",
+    "rechnungsdatum": "2026-09-20",
+    "leistungsdatum": "2026-09-20",
+    "bestell_nr": "B-2026-0021",
+    "lieferant": {
+      "name": "Gröttner AG & Co. OHG",
+      "strasse": "Sigfried-Gnatz-Ring 83-91",
+      "plz": "08013",
+      "ort": "Ludwigsburg",
+      "land": "DE",
+      "ust_idnr": "DE663069973",
+      "iban": "DE19773602606474687234",
+      "bic": "GBSXDE8DUDD"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "601.04",
+        "steuersatz": 19,
+        "netto": "4207.28"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": "3.00",
+      "skonto_tage": 14
+    },
+    "faellig_am": "2026-11-19",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "4207.28",
+        "steuer": "799.38"
+      }
+    ],
+    "netto": "4207.28",
+    "steuer": "799.38",
+    "brutto": "5006.66"
+  }
+}

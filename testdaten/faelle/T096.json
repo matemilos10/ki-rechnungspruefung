@@ -1,0 +1,70 @@
+{
+  "fall_id": "T096",
+  "gruppe": "e-rechnung",
+  "format": "zugferd",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0139",
+    "lieferanten_nr": "K-10029",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002466",
+    "rechnungsdatum": "2026-07-27",
+    "leistungsdatum": "2026-07-23",
+    "bestell_nr": "B-2026-0139",
+    "lieferant": {
+      "name": "Siering",
+      "strasse": "Mentzelplatz 6-8",
+      "plz": "61565",
+      "ort": "Kleve",
+      "land": "DE",
+      "ust_idnr": "DE939263717",
+      "iban": "DE45271111615280988516",
+      "bic": "LVYNDEDSTWG"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1002",
+        "bezeichnung": "Toner schwarz, Laserdrucker",
+        "menge": 17,
+        "einheit": "Stück",
+        "einzelpreis": "46.59",
+        "steuersatz": 19,
+        "netto": "792.03"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-09-25",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "792.03",
+        "steuer": "150.49"
+      }
+    ],
+    "netto": "792.03",
+    "steuer": "150.49",
+    "brutto": "942.52"
+  }
+}

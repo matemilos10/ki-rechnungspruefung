@@ -1,0 +1,76 @@
+{
+  "fall_id": "S09",
+  "testsatz": "B",
+  "titel": "Ohne Bestellbezug, ohne Zuständigkeit",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "bestellbezug"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Bestätigung durch die Kreditorenbuchhaltung"
+  },
+  "erp_bezug": {
+    "bestell_nr": null,
+    "lieferanten_nr": "K-90010",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "WD-2026-118",
+    "rechnungsdatum": "2026-10-31",
+    "leistungsdatum": "2026-10-30",
+    "bestell_nr": null,
+    "lieferant": {
+      "name": "Wartungsdienst Berger e.K.",
+      "strasse": "Rheinallee 5",
+      "plz": "68161",
+      "ort": "Mannheim",
+      "land": "DE",
+      "ust_idnr": "DE440829174",
+      "iban": "DE08680501010024778163",
+      "bic": "FRSPDE66XXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "W-04",
+        "bezeichnung": "Wartung Klimaanlage Q4 2026",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "680.00",
+        "steuersatz": 19,
+        "netto": "680.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-30",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "680.00",
+        "steuer": "129.20"
+      }
+    ],
+    "netto": "680.00",
+    "steuer": "129.20",
+    "brutto": "809.20"
+  }
+}

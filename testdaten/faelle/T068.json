@@ -1,0 +1,92 @@
+{
+  "fall_id": "T068",
+  "gruppe": "e-rechnung",
+  "format": "zugferd",
+  "fehlertyp": "fehlender_wareneingang",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "3way_match"
+    ],
+    "beschreibung": "Rechnung über Bestellung ohne vollständigen Wareneingang"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0056",
+    "lieferanten_nr": "K-10012",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "INV-02508",
+    "rechnungsdatum": "2026-09-12",
+    "leistungsdatum": "2026-09-07",
+    "bestell_nr": "B-2026-0056",
+    "lieferant": {
+      "name": "Mülichen",
+      "strasse": "Weitzelplatz 9/8",
+      "plz": "47143",
+      "ort": "Hoyerswerda",
+      "land": "DE",
+      "ust_idnr": "DE412446632",
+      "iban": "DE10581223623166587603",
+      "bic": "NMYSDEBY4AW"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2001",
+        "bezeichnung": "Notebook 14 Zoll",
+        "menge": 2,
+        "einheit": "Stück",
+        "einzelpreis": "904.18",
+        "steuersatz": 19,
+        "netto": "1808.36"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 11,
+        "einheit": "Stück",
+        "einzelpreis": "79.67",
+        "steuersatz": 19,
+        "netto": "876.37"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 7,
+        "einheit": "Stück",
+        "einzelpreis": "338.03",
+        "steuersatz": 19,
+        "netto": "2366.21"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-10-12",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "5050.94",
+        "steuer": "959.68"
+      }
+    ],
+    "netto": "5050.94",
+    "steuer": "959.68",
+    "brutto": "6010.62"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "fall_id": "T071",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "automatisch",
+    "verletzte_pruefungen": [],
+    "beschreibung": "fehlerfrei"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0029",
+    "lieferanten_nr": "K-10006",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2850",
+    "rechnungsdatum": "2026-07-26",
+    "leistungsdatum": "2026-07-26",
+    "bestell_nr": "B-2026-0029",
+    "lieferant": {
+      "name": "Müller",
+      "strasse": "Victoria-Pechel-Gasse 219",
+      "plz": "61939",
+      "ort": "Schweinfurt",
+      "land": "DE",
+      "ust_idnr": "DE314291109",
+      "iban": "DE06169985435346247510",
+      "bic": "OTSDDEE8N6Q"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-1003",
+        "bezeichnung": "Kugelschreiber blau, 10er-Pack",
+        "menge": 47,
+        "einheit": "Pack",
+        "einzelpreis": "4.57",
+        "steuersatz": 19,
+        "netto": "214.79"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 5,
+        "einheit": "Stück",
+        "einzelpreis": "549.77",
+        "steuersatz": 19,
+        "netto": "2748.85"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 30,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-08-25",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "2963.64",
+        "steuer": "563.09"
+      }
+    ],
+    "netto": "2963.64",
+    "steuer": "563.09",
+    "brutto": "3526.73"
+  }
+}

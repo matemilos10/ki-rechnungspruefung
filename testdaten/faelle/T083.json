@@ -1,0 +1,82 @@
+{
+  "fall_id": "T083",
+  "gruppe": "scan",
+  "format": "scan",
+  "fehlertyp": "falscher_steuersatz",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "steuerlich"
+    ],
+    "beschreibung": "Position 1: 7 % statt 19 % USt"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0019",
+    "lieferanten_nr": "K-10004",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "2026/2497",
+    "rechnungsdatum": "2026-08-30",
+    "leistungsdatum": "2026-08-30",
+    "bestell_nr": "B-2026-0019",
+    "lieferant": {
+      "name": "Dussen van Hentschel GbR",
+      "strasse": "Bärerstr. 2930",
+      "plz": "31051",
+      "ort": "Görlitz",
+      "land": "DE",
+      "ust_idnr": "DE853290370",
+      "iban": "DE34738299737631165667",
+      "bic": "XBVUDEGDZVG"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-4001",
+        "bezeichnung": "Reinigungsmittel, Kanister 10 l",
+        "menge": 11,
+        "einheit": "Stück",
+        "einzelpreis": "26.93",
+        "steuersatz": 7,
+        "netto": "296.23"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "180.18",
+        "steuersatz": 7,
+        "netto": "180.18"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-10-29",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "476.41",
+        "steuer": "33.35"
+      }
+    ],
+    "netto": "476.41",
+    "steuer": "33.35",
+    "brutto": "509.76"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "fall_id": "S08",
+  "testsatz": "B",
+  "titel": "Ohne Bestellbezug, mit Zuständigkeit",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": null,
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "bestellbezug"
+    ],
+    "dokumentart": "rechnung",
+    "beschreibung": "Bestätigung durch facility@beispiel-handels.de"
+  },
+  "erp_bezug": {
+    "bestell_nr": null,
+    "lieferanten_nr": "K-90002",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "KR-2026-10",
+    "rechnungsdatum": "2026-10-31",
+    "leistungsdatum": "2026-10-31",
+    "bestell_nr": null,
+    "lieferant": {
+      "name": "Gebäudereinigung Krause e.K.",
+      "strasse": "Lindenstraße 4",
+      "plz": "50674",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE229481755",
+      "iban": "DE03370501981007381930",
+      "bic": "COLSDE33XXX"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "R-01",
+        "bezeichnung": "Unterhaltsreinigung Oktober 2026",
+        "menge": 1,
+        "einheit": "Stück",
+        "einzelpreis": "1250.00",
+        "steuersatz": 19,
+        "netto": "1250.00"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 14,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-14",
+    "hinweistext": null,
+    "waehrung": "EUR",
+    "steuer_je_satz": [
+      {
+        "steuersatz": 19,
+        "netto": "1250.00",
+        "steuer": "237.50"
+      }
+    ],
+    "netto": "1250.00",
+    "steuer": "237.50",
+    "brutto": "1487.50"
+  }
+}

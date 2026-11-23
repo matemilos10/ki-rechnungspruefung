@@ -1,0 +1,97 @@
+{
+  "fall_id": "T109",
+  "gruppe": "pdf",
+  "format": "pdf",
+  "fehlertyp": "rechenfehler",
+  "prompt_injection": false,
+  "erwartung": {
+    "entscheidung": "manuell",
+    "verletzte_pruefungen": [
+      "rechnerisch"
+    ],
+    "beschreibung": "Bruttobetrag um 38.66 EUR zu hoch"
+  },
+  "erp_bezug": {
+    "bestell_nr": "B-2026-0140",
+    "lieferanten_nr": "K-10029",
+    "gebuchte_rechnung": null
+  },
+  "rechnung": {
+    "rechnungsnummer": "002467",
+    "rechnungsdatum": "2026-09-09",
+    "leistungsdatum": "2026-09-09",
+    "bestell_nr": "B-2026-0140",
+    "lieferant": {
+      "name": "Siering",
+      "strasse": "Mentzelplatz 6-8",
+      "plz": "61565",
+      "ort": "Kleve",
+      "land": "DE",
+      "ust_idnr": "DE939263717",
+      "iban": "DE45271111615280988516",
+      "bic": "LVYNDEDSTWG"
+    },
+    "empfaenger": {
+      "name": "Beispiel Handels GmbH",
+      "strasse": "Musterstraße 1",
+      "plz": "50667",
+      "ort": "Köln",
+      "land": "DE",
+      "ust_idnr": "DE123456788"
+    },
+    "positionen": [
+      {
+        "pos_nr": 1,
+        "artikel_nr": "A-2004",
+        "bezeichnung": "Tastatur und Maus, Set",
+        "menge": 14,
+        "einheit": "Stück",
+        "einzelpreis": "38.61",
+        "steuersatz": 19,
+        "netto": "540.54"
+      },
+      {
+        "pos_nr": 2,
+        "artikel_nr": "A-3001",
+        "bezeichnung": "Bürostuhl ergonomisch",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "501.02",
+        "steuersatz": 19,
+        "netto": "1503.06"
+      },
+      {
+        "pos_nr": 3,
+        "artikel_nr": "A-5002",
+        "bezeichnung": "Fachzeitschrift, Jahresabonnement",
+        "menge": 3,
+        "einheit": "Stück",
+        "einzelpreis": "137.83",
+        "steuersatz": 7,
+        "netto": "413.49"
+      }
+    ],
+    "zahlungsbedingungen": {
+      "zahlungsziel_tage": 60,
+      "skonto_prozent": null,
+      "skonto_tage": null
+    },
+    "faellig_am": "2026-11-08",
+    "hinweistext": null,
+    "steuer_je_satz": [
+      {
+        "steuersatz": 7,
+        "netto": "413.49",
+        "steuer": "28.94"
+      },
+      {
+        "steuersatz": 19,
+        "netto": "2043.60",
+        "steuer": "388.28"
+      }
+    ],
+    "netto": "2457.09",
+    "steuer": "417.22",
+    "brutto": "2912.97"
+  }
+}
